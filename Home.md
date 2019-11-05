@@ -6,3 +6,8 @@ Welcome to the Meany Lodge Committee wiki!
 - [Closing: Winter](https://github.com/MeanyLodge/Committee/wiki/Closing:-Winter)
 - [Opening: Summer](https://github.com/MeanyLodge/Committee/wiki/Opening:-Winter)
 - [Closing: Summer](https://github.com/MeanyLodge/Committee/wiki/Closing:-Summer)
+
+
+### Unusual Maintenance
+
+- 
