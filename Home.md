@@ -1,1 +1,4 @@
-Welcome to the Committee wiki!
+Welcome to the Meany Lodge Committee wiki!
+
+# Closing
+## [Closing: Winter]()
