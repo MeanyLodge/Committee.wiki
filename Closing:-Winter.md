@@ -30,6 +30,7 @@
     - [ ] Partly open all faucets in both dorms. Remove sink strainers to prevent overflow when opening.
     - [ ] Lock all 4 dorm exterior doors
     - [ ] Secure all window panels
+    - [ ] In ladies dorm, turn off thermostat and fan
 8. Kitchen
     - [ ] Under sink next to oven, open HWT drain valve (near #4, and corresponding valve at the same level)
     - [ ] Above the prewash sink, lock open the hose valves
