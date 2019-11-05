@@ -26,3 +26,17 @@
     - [ ] Lock exterior tunnel door, first aid room door, and wood room door.
     - [ ] Turn off the stairwell heater. Switch located in basement at ceiling near door post.
 7. Dorms
+    - [ ] Turn off HWT in hall between mens and women's dorms. The light bulb indicates status.
+    - [ ] Partly open all faucets in both dorms. Remove sink strainers to prevent overflow when opening.
+    - [ ] Lock all 4 dorm exterior doors
+    - [ ] Secure all window panels
+8. Kitchen
+    - [ ] Under sink next to oven, open HWT drain valve (near #4, and corresponding valve at the same level)
+    - [ ] Above the prewash sink, lock open the hose valves
+    - [ ] open all other faucets
+9. Misc.
+    - [ ] close the (2) drinking fountain valves
+    - [ ] Turn off switches at the far end of the pantry
+    - [ ] Turn off the Lodge radio
+    - [ ] Turn off the main power by pulling Main #1 handle down (Labeled "Main Disconnect"). 
+    - [ ] Lock the front door
