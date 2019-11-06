@@ -1,4 +1,4 @@
-# Items to buy for Meany Lodge
+# Items to Buy
 
 * [ ] circular saw blade(s)
     * size?
