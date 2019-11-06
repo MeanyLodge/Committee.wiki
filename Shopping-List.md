@@ -1,4 +1,4 @@
-# Items to Buy
+## Items to Acquire
 
 * [ ] circular saw blade(s)
     * size, 6-1/4"?
@@ -7,6 +7,7 @@
     - requirements: we can drain it when closing the lodge
     - idea: acquire one used, then plumb it to meet our needs
 * [ ] commons area windows [#11](https://github.com/MeanyLodge/Committee/issues/11)
+
 
 ### Acquired
 
