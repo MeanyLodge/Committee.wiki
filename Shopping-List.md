@@ -6,7 +6,7 @@
 * [ ] drinking fountain & water bottle filler
     - requirements: we can drain it when closing the lodge
     - idea: acquire one used, then plumb it to meet our needs
-* [ ] commons area windows #11
+* [ ] commons area windows [#11](https://github.com/MeanyLodge/Committee/issues/11)
 
 ### Acquired
 
