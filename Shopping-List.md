@@ -3,7 +3,10 @@
 * [ ] circular saw blade(s)
     * size, 6-1/4"?
 * [ ] silicon caulk, clear
-
+* [ ] drinking fountain & water bottle filler
+    - requirements: we can drain it when closing the lodge
+    - idea: acquire one used, then plumb it to meet our needs
+* [ ] commons area windows #11
 
 ### Acquired
 
