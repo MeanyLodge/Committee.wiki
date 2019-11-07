@@ -1,7 +1,7 @@
 ## Items to Acquire
 
 * [ ] circular saw blade(s)
-    * size, 6-1/4"?
+    * size, 6-1/2 or 7-1/4"?
 * [ ] silicon caulk, clear
 * [ ] drinking fountain & water bottle filler
     - requirements: we can drain it when closing the lodge
