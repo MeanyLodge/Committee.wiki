@@ -60,10 +60,6 @@
     - [x] Zoo
     - [x] Cat House
 
-### Shawn Bertagnole
-- [ ] seal the washroom countertop
-- [ ] backspash for the washroom counter
-
 ### Dave Claar
 - [ ] Brush 420 Rd, clean ditches, fill potholes
 - [ ] Mark trees on XC trails for removal, Remove if time permits
