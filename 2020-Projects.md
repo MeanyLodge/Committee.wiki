@@ -54,10 +54,7 @@
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
 - [ ] insulate wood shed Can not use styrofoam or batting because of hornets
 - [ ] build a glove/mitten drying rack
-- [ ] mark trees along driveway we intend to remove. Get Mary to approve.
-    - [ ] fell trees according to plan
-    - [ ] some fine day, get bulldozer to widen driveway so we can...
-    - [ ] erect a retaining wall along uphill side of driveway
+- [ ] mark trees along driveway we intend to remove. Get Mary to approve. #5
 - [ ] recover wood used in construction of snow bridge at skiers pickup
 
 
