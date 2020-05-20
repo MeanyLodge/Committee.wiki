@@ -55,6 +55,7 @@
 - [ ] insulate wood shed Can not use styrofoam or batting because of hornets
 - [ ] build a glove/mitten drying rack
 - [ ] mark trees along driveway we intend to remove. Get Mary to approve. [#13](https://github.com/MeanyLodge/Committee/issues/13)
+    - [ ] fell trees within 6' of the uphill side of the driveway
 - [ ] recover wood used in construction of snow bridge at skiers pickup
 
 
