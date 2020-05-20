@@ -9,10 +9,3 @@ This wiki is a complement to the [meanylodge.github.io](https://meanylodge.githu
 ## Projects
 - [2020](2020-Projects)
 - [2019](2019-Projects)
-
-## Prepping the Lodge
-
-- [Opening: Winter](https://github.com/MeanyLodge/Committee/wiki/Opening:-Winter)
-- [Closing: Winter](https://github.com/MeanyLodge/Committee/wiki/Closing:-Winter)
-- [Opening: Summer](https://github.com/MeanyLodge/Committee/wiki/Opening:-Summer)
-- [Closing: Summer](https://github.com/MeanyLodge/Committee/wiki/Closing:-Summer)
