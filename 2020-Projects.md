@@ -1,0 +1,86 @@
+### Sponsor, Description
+
+#### Needs a Sponsor
+- [ ] Investigate and repair source of water damage near tunnel entrance
+- [ ] Bridge over tombstone canyon from South is eroding and needs repair.
+
+#### Alex de Clerk
+- [ ] Replace Tomcat Differential
+
+#### Phil Christy
+- [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation  - either with trench or build up a terrace
+- [ ] Cut firewood supply
+    - [ ] Clean up felled trees, cut into rounds and stack to season.
+
+#### Michael Moreland
+- [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
+- [ ] Shipping containers for storage
+    - [ ] dig out trench for footings
+    - [ ] complete foundation work
+    - [ ] purchase container and get delivered
+- Ski Hill
+    - [ ] Finish digging upper trench for comms & power
+    - [ ] Install all needed conduit
+
+#### Rick Ingham
+- [ ] Moose - replace plywood bed
+
+#### Norm Vigus
+- [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
+- [ ] Replace Worm tow Bull and Idler wheels, Tacoma Steel quote $300
+
+#### Nigel Steere
+- [ ] Super Worm & Turtle Bull & Idler wheels
+- [ ] Super Worm wheel got split - needs re-gluing.
+
+#### Jim Fahey
+- [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
+- [ ] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
+- [ ] Paint and install 4 x 8 plywood sign by Turtle Tow
+- Ski Hill
+    - [ ] Need new required safety signs
+- Dam
+    - [ ] Water pipe inside dam failing, needs attention
+    - [ ] consider adding mill pond liner to allow easier cleaning
+    - [ ] design and install clean out valve
+- Turtle Tow
+    - [ ] drill new hole in "I" beam to hold tow lower for low snow levels
+    - [ ] design better belt holding system on drive belt
+- [ ] Kitchen, fix faucet by window
+- [ ] Design and install new propane powered generator for lodge
+- [ ] Replace the Mach rope
+
+#### Matt Simerson
+- [ ] Replace small window on stairs going up to cut down the cold air from around the window
+- [ ] insulate wood shed Can not use styrofoam or batting because of hornets
+- [ ] build a glove/mitten drying rack
+- [ ] mark trees along driveway we intend to remove. Get Mary to approve.
+    - [ ] fell trees according to plan
+    - [ ] some fine day, get bulldozer to widen driveway so we can...
+    - [ ] erect a retaining wall along uphill side of driveway
+- [ ] recover wood used in construction of snow bridge at skiers pickup
+
+
+#### Maud de Bel
+- Paint exterior of buildings
+    - [ ] Mach tow hut
+    - [ ] Lodge (top)
+
+#### Shawn Bertagnole
+- [ ] seal the washroom countertop
+- [ ] backspash for the washroom counter
+- [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2yrs of wood
+
+#### Dave Claar
+- [ ] Brush 420 Rd, clean ditches, fill potholes
+- [ ] Mark trees on XC trails for removal, Remove if time permits
+- [ ] Install new culverts on Nickies to improve drainage
+- [ ] Work with Mike L on zoo Addition. draw plans, prepare site, pour footings, build outer walls and roof.
+- [ ] Culvert near [Pump House](https://meanylodge.github.io/Pump-House)
+
+#### Patti Polinsky
+- [ ] Wash through at Skiers Pick-up, there is a culvert ~25-50ft from the washout (towards I-90) that probably needs to be cleaned out (UPDATE: culvert has some sediment, could use cleaning, but bigger problem is that its uphill from the 2-track that water was flowing down this winter. Regrading of that 2-track is needed)
+- [ ] Refinish the kitchen floor
+
+#### Beverly Setzer
+- [ ] Generator Hut needs shoring up, rotten support beam.
