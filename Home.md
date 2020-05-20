@@ -16,7 +16,3 @@ This wiki is a complement to the [meanylodge.github.io](https://meanylodge.githu
 - [Closing: Winter](https://github.com/MeanyLodge/Committee/wiki/Closing:-Winter)
 - [Opening: Summer](https://github.com/MeanyLodge/Committee/wiki/Opening:-Summer)
 - [Closing: Summer](https://github.com/MeanyLodge/Committee/wiki/Closing:-Summer)
-
-## Unusual Maintenance
-
-- [Pump House Roof Removal](https://github.com/MeanyLodge/Committee/wiki/Pump-House-Roof-Removal)
