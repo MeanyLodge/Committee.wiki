@@ -56,7 +56,8 @@
 - [ ] build a glove/mitten drying rack
 - [ ] build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] recover wood used in construction of snow bridge at skiers pickup
-
+- [ ] caulk unused screw holes in roof of Pump House.
+- [ ] install exterior motion light on Pump House
 
 #### Maud de Bel
 - Paint exterior of buildings
