@@ -14,10 +14,7 @@
 
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
-- [ ] Shipping containers for storage
-    - [ ] dig out trench for footings
-    - [ ] complete foundation work
-    - [ ] purchase container and get delivered
+- [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - Ski Hill
     - [ ] Finish digging upper trench for comms & power
     - [ ] Install all needed conduit
