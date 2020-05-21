@@ -34,6 +34,7 @@
 - Water System
     - [ ] Dam - clean out
     - [ ] Change water filters, ask Phil
+    - [x] Clean silt out of dam reservoir
 
 
 ### Prior to Mushroom weekend
