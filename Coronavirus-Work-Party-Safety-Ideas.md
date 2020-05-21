@@ -23,6 +23,7 @@
 * dorms accessible only via exterior doors, only for persons occupying them
 * zoo, dorms, & tow hut accessible in inclement weather
 * work party signups have $10 charge to cover food (ages 12+, so work parties don't cost the club)
+* maintain comprehensive roster for contact tracing
 
 ### CDC guidelines for reopening
 
