@@ -1,14 +1,21 @@
 
 ### Early Summer
-- [ ] Firewood - split and stack outdoors, so the summer sun seasons it
+- [x] Firewood - split and stack outdoors, so the summer sun seasons it
+- [x] Firewood - transported rounds from top 'o hill into "sunning positions."
+- [x] Fire safety: remove all wood and wooden debris from a 20' perimeter around the lodge
 
 ### Summer / Fall
 - [ ] Fire exit signs - replace batteries. Change north batteries on even years, south on odd years.
 - [ ] Smoke and carbon monoxide detectors - change batteries and test
 - [ ] Fire extinguishers - bring to town for annual inspection
 - [ ] Kitchen stove: annual maintenance
+    - [x] do a "first pass" cleaning of the range hood. Removed exhaust grills and cleaned most gunk off them
+    - [x] purchase degreaser to remove more of the gunk in areas where it couldn't be easily removed with a flat edged spatula
+    - [ ] degrease the range hood
 - [ ] Wood stove: sweep the chimney
-- [ ] Generators - test both - run under load
+- Generators:
+    - [x] Zoo test & run under load
+    - [ ] Lodge test & run under load
 - Water Bars - repair and trench out all existing water bars
     - [ ] on the 420 road
     - [ ] on lodge property
@@ -18,8 +25,10 @@
 - [ ] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
 - Fuel
-    - [ ] purchase diesel fuel
-    - [ ] purchase gasoline
+    - [ ] purchase diesel fuel (17.5" of 46" tank. Gage reads 3/8, tank is 1,000 gallons.
+    - purchase gasoline
+        - [ ] cat house tank: 25.5" of 46"
+        - [ ] diesel hut tank: 23" of 46"
     - [ ] purchase propane
 - Snow Machines
     - [ ] oil and grease
