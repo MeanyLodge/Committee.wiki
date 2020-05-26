@@ -11,7 +11,7 @@
 - [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation  - either with trench or build up a terrace
 - [ ] Cut firewood supply
     - [ ] Felled tree above swamp, cut into rounds, split, and stack to season.
-    - [x] Felled tree nearest diesel hut, cut, split and stacked
+    - [x] Felled tree nearest diesel hut, cut, split and stacked near lodge
 
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
