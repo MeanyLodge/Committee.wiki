@@ -8,10 +8,12 @@
 - [ ] Fire exit signs - replace batteries. Change north batteries on even years, south on odd years.
 - [ ] Smoke and carbon monoxide detectors - change batteries and test
 - [ ] Fire extinguishers - bring to town for annual inspection
-- [ ] Kitchen stove: annual maintenance
+- Kitchen:
+    - [ ] stove/range annual maintenance
     - [x] do a "first pass" cleaning of the range hood. Removed exhaust grills and cleaned most gunk off them
     - [x] purchase degreaser to remove more of the gunk in areas where it couldn't be easily removed with a flat edged spatula
     - [ ] degrease the range hood
+    - [ ] remind expired food workers to renew their cards
 - [ ] Wood stove: sweep the chimney
 - Generators:
     - [x] Zoo test & run under load
