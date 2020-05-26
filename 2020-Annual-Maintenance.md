@@ -5,9 +5,11 @@
 - [x] Fire safety: remove all wood and wooden debris from a 20' perimeter around the lodge
 
 ### Summer / Fall
-- [ ] Fire exit signs - replace batteries. Change north batteries on even years, south on odd years.
-- [ ] Smoke and carbon monoxide detectors - change batteries and test
-- [ ] Fire extinguishers - bring to town for annual inspection
+- Fire Safety
+    - [ ] Fire exit signs - replace batteries. Change north batteries on even years, south on odd years.
+    - [ ] Smoke and carbon monoxide detectors - change batteries and test
+    - [ ] Fire extinguishers - bring to town for annual inspection
+    - [ ] Mow grass around lodge and on the hill
 - Kitchen:
     - [ ] stove/range annual maintenance
     - [ ] range hood
@@ -23,7 +25,6 @@
     - [ ] on the 420 road
     - [ ] on lodge property
 - [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
-- [ ] Mow grass around lodge and on the hill
 - [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [ ] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
