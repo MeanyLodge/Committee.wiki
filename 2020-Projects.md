@@ -34,7 +34,6 @@
 #### Jim Fahey
 - [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
 - [ ] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
-- [ ] Paint and install 4 x 8 plywood sign by Turtle Tow
 - Ski Hill
     - [ ] Need new required safety signs
 - Dam
@@ -58,6 +57,7 @@
 - [ ] install exterior motion light on Pump House
 - [x] rolled the hitch of [Pack-Rat's](https://meanylodge.github.io/Pack-Rat) roller out of the driveway
 - [x] replaced decayed guard rail on Tow Hut platform
+- [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 
 #### Maud de Bel
 - Paint exterior of buildings
