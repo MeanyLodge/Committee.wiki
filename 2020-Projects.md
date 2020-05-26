@@ -83,6 +83,11 @@
 #### Beverly Setzer
 - [ ] Generator Hut needs shoring up, rotten support beam.
 
+#### Juniors
+- [x] brush cleanup on Junior trail
+- [x] brush cleanup behind the diesel hut
+- [x] trench digging at mid-tower (5/23)
+
 
 ###### Sources
 - [2020 Job List](https://docs.google.com/spreadsheets/d/1nfzS1-X-nbi7EbtkVqKx9IZ4TflINx13XerAhoAwv4c/edit#gid=0), [2019 Job List](https://docs.google.com/spreadsheets/d/136_UgGvjI8vnNWbell--QhD7jYl7qzIAX_5-jXrUs5k/edit#gid=0)
