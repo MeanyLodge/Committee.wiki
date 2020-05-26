@@ -1,6 +1,6 @@
 
 ### Early Summer
-- [x] Firewood - split and stack outdoors, so the summer sun seasons it
+- [x] Firewood - split and stack outdoors, so the summer warmth seasons it
 - [x] Firewood - transported rounds from top 'o hill into "sunning positions."
 - [x] Fire safety: remove all wood and wooden debris from a 20' perimeter around the lodge
 
