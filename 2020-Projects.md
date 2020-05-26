@@ -52,9 +52,10 @@
 - [ ] insulate wood shed Can not use styrofoam or batting because of hornets
 - [ ] build a glove/mitten drying rack
 - [ ] build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
-- [ ] recover wood used in construction of snow bridge at skiers pickup
+- [x] recover wood used in construction of snow bridge at skiers pickup
 - [ ] caulk unused screw holes in roof of Pump House.
 - [ ] install exterior motion light on Pump House
+- [x] rolled the hitch of [Pack-Rat's](https://meanylodge.github.io/Pack-Rat) roller out of the driveway
 
 #### Maud de Bel
 - Paint exterior of buildings
