@@ -50,13 +50,14 @@
 
 #### Matt Simerson
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
-- [ ] insulate wood shed Can not use styrofoam or batting because of hornets
+- [ ] insulate wood shed, cannot use styrofoam or batting because of hornets/insects
 - [ ] build a glove/mitten drying rack
 - [ ] build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [x] recover wood used in construction of snow bridge at skiers pickup
 - [ ] caulk unused screw holes in roof of Pump House.
 - [ ] install exterior motion light on Pump House
 - [x] rolled the hitch of [Pack-Rat's](https://meanylodge.github.io/Pack-Rat) roller out of the driveway
+- [x] replaced decayed guard rail on Tow Hut platform
 
 #### Maud de Bel
 - Paint exterior of buildings
