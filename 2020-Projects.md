@@ -1,7 +1,7 @@
 ### Sponsor, Description
 
 #### Needs a Sponsor
-- [ ] Investigate and repair source of water damage near tunnel entrance
+- [ ] 2021 - Repair leaking roof on tunnel.
 - [ ] Bridge over tombstone canyon from South is eroding and needs repair.
 
 #### Alex de Clerk
