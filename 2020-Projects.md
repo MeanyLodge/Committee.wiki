@@ -19,6 +19,11 @@
 - Ski Hill
     - [ ] Finish digging upper trench for comms & power
     - [ ] Install all needed conduit
+- [x] Staircase Fire Door – new counter-weight installed with spring-arrest and turnbuckle adjustment (for future maintenance) so door centers on frame opening. Started extending conduit for electro-magnetic release.
+- [x] Jim’s Den – re-conduiting work for fire-alarm system and emergency lighting (wall had been placed on top of junction box).
+- [x] Emergency Lighting moved & re-conduited in Entrance Hall to allow space for new glove dryer.
+- [x] First Aid Room – north wall cleared for new control centre
+- [x] Committee Dorm – strobe with delay timer added to emergency lighting for furnace power-outage protection
 
 #### Rick Ingham
 - [ ] Moose - replace plywood bed
