@@ -43,10 +43,7 @@
 - [ ] Design and install new propane powered generator for lodge
 
 ### Hope & Maud & ?
-- Emergency Clothes
-    - [x] Finish supplies list
-    - [x] Place in bins for storage
-    - [x] Store in Zoo
+- [x] Emergency Clothes: finish supplies list, place in bins for storage, store in Zoo
 
 ### Matt Simerson
 - [x] Fix water leak in wood room roof
