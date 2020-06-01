@@ -15,9 +15,7 @@
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
-- Ski Hill
-    - [ ] Finish digging upper trench for comms & power
-    - [ ] Install all needed conduit
+- [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
 - [x] Staircase Fire Door – new counter-weight installed with spring-arrest and turnbuckle adjustment (for future maintenance) so door centers on frame opening. Started extending conduit for electro-magnetic release.
 - [x] Jim’s Den – re-conduiting work for fire-alarm system and emergency lighting (wall had been placed on top of junction box).
 - [x] Emergency Lighting moved & re-conduited in Entrance Hall to allow space for new glove dryer.
