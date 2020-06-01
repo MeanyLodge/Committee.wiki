@@ -73,8 +73,8 @@
 
 #### Dave Claar
 - [ ] Brush 420 Rd, clean ditches, fill potholes
-- [ ] Mark trees on XC trails for removal, Remove if time permits
-- [ ] Install new culverts on Nickies to improve drainage
+- [ ] Mark trees on XC trails for removal, remove if time permits
+- [ ] Install new culverts on Nikki's to improve drainage
 - [ ] Work with Mike L on zoo Addition. [#14](https://github.com/MeanyLodge/Committee/issues/14)
 - [ ] Culvert near [Pump House](https://meanylodge.github.io/Pump-House)
 
