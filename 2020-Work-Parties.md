@@ -1,7 +1,5 @@
 #### Fixed Dates
-- Aug 2nd: hand mop kitchen floor
-- Aug 3rd: kitchen floor refinishing
-- Aug 3-9th: no kitchen traffic
+- Aug 2nd: hand mop kitchen floor, 3rd: kitchen floor refinishing, 3-9th: no kitchen traffic
 
 
 #### Work Party signups
