@@ -25,7 +25,7 @@
 - Meal service is optional at signup and costs $10/person (age 12+).
 - Meals will be brought to the outside tables at meal times
 - backup: dining room tables arranged vertically with 6'+ apart
-- kitchen staff work at most, every other weekend (reduce group 
+- kitchen staff work at most, every other weekend (reduce group mixing)
 
 #### Dining
 - using a chainsaw, cut 8-10 double-length cottonwood rounds for tables
