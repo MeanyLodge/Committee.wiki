@@ -64,7 +64,7 @@
 - [ ] Brush 420 Rd, clean ditches, fill potholes
 - [ ] Mark trees on XC trails for removal, Remove if time permits
 - [ ] Install new culverts on Nikki's to improve drainage
-- [ ] Work with Mike L on zoo Addition. draw plans, prepare site, pour footings, build outer walls and roof.
+- [ ] Work with Mike L on zoo Addition. [#14](https://github.com/MeanyLodge/Committee/issues/14)
 - [x] Replace Hippo tracks
 - [x] Retrieve reader Board on 420 Rd
 - [x] Close Gate on Nickies Trail
