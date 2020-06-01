@@ -13,7 +13,7 @@
     - [x] Felled trees near diesel hut: cut, split and stacked near lodge
 
 #### Michael Moreland
-- [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
+- [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - Ski Hill
     - [ ] Finish digging upper trench for comms & power
