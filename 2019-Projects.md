@@ -63,7 +63,7 @@
 ### Dave Claar
 - [ ] Brush 420 Rd, clean ditches, fill potholes
 - [ ] Mark trees on XC trails for removal, Remove if time permits
-- [ ] Install new culverts on Nickies to improve drainage
+- [ ] Install new culverts on Nikki's to improve drainage
 - [ ] Work with Mike L on zoo Addition. draw plans, prepare site, pour footings, build outer walls and roof.
 - [x] Replace Hippo tracks
 - [x] Retrieve reader Board on 420 Rd
