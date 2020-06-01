@@ -5,7 +5,7 @@
 
 #### Michael Moreland
 - [x] Power to Jane during last years tree felling link between Cat House & Jane was disconnected and left
-- [x] TomCat Ski Bin pictures new bin is blank, old bins are faded, give children paint supplies & stand well back
+- [x] TomCat Ski Bin pictures: give children paint supplies & stand well back
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing if similar diameter
 
 #### Patti Polinsky
@@ -16,10 +16,10 @@
 ### Rick Ingham
 - Moose
     - [x] accelerator cable
-    - x pressure relief valve (drop)
+    - [ ] pressure relief valve (drop)
 
 ### Norm Vigus
-- [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
+- [ ] Mach Tow Routing Jigs: labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
 - Super Worm & Turtle Bull & Idler wheels
     - [ ] Super Worm wheel got split - needs re-gluing.
     - [ ] Add 'Benite' to both systems as per Mach to improve snow & ice shedding
@@ -28,10 +28,9 @@
 - [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
 - [ ] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
 - [ ] Paint and install 4 x 8 plywood sign by Turtle Tow
-- Ski Hill
-    - [ ] Need new required safety signs
-    - [ ] Finish digging upper trench for comms & power
-    - [ ] Install all needed conduit
+- Ski Hill 
+    - [x] Need new required safety signs
+    - [ ] Install all needed conduit [#15](https://github.com/MeanyLodge/Committee/issues/15)
 - Dam
     - [ ] Water pipe inside dam failing, needs attention
     - [ ] consider adding mill pond liner to allow easier cleaning
