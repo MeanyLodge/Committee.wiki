@@ -1,7 +1,7 @@
 ### Sponsor, Description
 
 #### Needs a Sponsor
-- [ ] 2021 - Repair leaking roof on tunnel. [#12](https://github.com/MeanyLodge/Committee/issues/12)
+- [ ] 2021 - Repair leaking roof above tunnel. [#12](https://github.com/MeanyLodge/Committee/issues/12)
 - [ ] Bridge over tombstone canyon from South is eroding and needs repair.
 
 #### Alex de Clerk
