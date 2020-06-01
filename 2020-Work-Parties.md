@@ -30,8 +30,8 @@
 #### Dining
 - using a chainsaw, cut 8-10 double-length cottonwood rounds for tables
 - also cut (25) single length (23") rounds for chairs.
-- distribute these tables and chairs in nice-to-hang-out areas around the lodge, appropriately distanced.
-- Rounds are easy to roll around and can be used through the season. This avoids hauling tables and chairs in and out of the lodge.
+- distribute these tables and chairs areas around the lodge, appropriately distanced.
+- Rounds can be rolled around and used through the season. This avoids hauling tables and chairs from the lodge.
 	
 #### Restrooms
 - use of trees is encouraged
