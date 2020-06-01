@@ -3,6 +3,7 @@
 - [x] Firewood - split and stack outdoors, so the summer warmth seasons it
 - [x] Firewood - transported rounds from top 'o hill into "sunning positions."
 - [x] Fire safety: remove all wood and wooden debris from a 20' perimeter around the lodge
+- [ ] Reader board on 420 road: transport up to the lodge
 
 ### Summer / Fall
 - Fire Safety
@@ -67,3 +68,4 @@
     - [ ] Propane hut
     - [ ] Tow Hut
 - [ ] Drain and run empty gas pole saws
+- [ ] Reader board on 420 road: transport from lodge to 420 entrance
