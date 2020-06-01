@@ -16,9 +16,10 @@
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
-- [x] Staircase Fire Door – new counter-weight installed with spring-arrest and turnbuckle adjustment (for future maintenance) so door centers on frame opening. Started extending conduit for electro-magnetic release.
-- [x] Jim’s Den – re-conduiting work for fire-alarm system and emergency lighting (wall had been placed on top of junction box).
-- [x] Emergency Lighting moved & re-conduited in Entrance Hall to allow space for new glove dryer.
+- [x] Staircase Fire Door – new counter-weight installed with spring-arrest and turnbuckle adjustment (for future maintenance) so door centers on frame opening.
+- [ ] Extending conduit for electro-magnetic release.
+- [x] Jim’s Den – conduit work for fire-alarm system and emergency lighting.
+- [x] Emergency Lighting moved in Entrance Hall for new glove dryer.
 - [x] First Aid Room – north wall cleared for new control centre
 - [x] Committee Dorm – strobe with delay timer added to emergency lighting for furnace power-outage protection
 
