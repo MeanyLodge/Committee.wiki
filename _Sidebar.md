@@ -1,4 +1,10 @@
-- [2020 Annual Maint.](2020-Annual-Maintenance)
+#### 2021
 - [2021 Projects](2021-Projects)
-- [2020 Projects](2020-Projects)
-- [2019 Projects](2019-Projects)
+
+#### 2020
+- [Annual Maint.](2020-Annual-Maintenance)
+- [Projects](2020-Projects)
+- [Work Parties](2020-Work-Parties)
+
+#### 2019
+- [Projects](2019-Projects)
