@@ -10,7 +10,7 @@ We are planning work parties for this summer and fall. We hope you will join us.
 - The first floor of the lodge is off limits to all but the kitchen workers.
 - Restrooms and showers are available with enhanced cleaning procedures.
 - To organize social distancing, when you sign up for a work party, you will sign up with your 'quarantine unit" (family) for a specific task or project.
-- Please bring a mask. Plan to wear it when entering the lodge and when near others not in your quarantine unit.
+- Please bring a mask for every person in your group. Plan to wear it when entering the lodge and when near others not in your quarantine unit.
 - Tasks will be primarily outdoors.
 - You must sign up for a work parties. We must maintain accurate lists for contact tracing.
 - When you arrive at Meany we will ask you if you have followed the [Mountaineer's Covid-19 protocols](https://www.mountaineers.org/membership/the-mountaineers-covid-19-response)
