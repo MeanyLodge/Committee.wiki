@@ -17,7 +17,7 @@
         - [x] do a "first pass" cleaning of the range hood. Removed exhaust grills and cleaned off bulk gunk with flat edged spatula
         - [x] purchase degreaser to remove more of the gunk in other areas
         - [ ] degrease the range hood
-    - [ ] remind expired food workers to renew their cards
+    - [x] remind expired food workers to renew their cards
 - [ ] Wood stove: sweep the chimney
 - Generators:
     - [x] Zoo test & run under load
