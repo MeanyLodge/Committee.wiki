@@ -1,13 +1,13 @@
 ### Friends of Meany
 
-We are planning work parties for this summer and fall. We hope you will join us. Given the Covid-19 restrictions, we have set up some new protocols that we must enforce at these work parties. We thank you in advance for taking time to learn these and help us all to follow them.
+This is the Meany Lodge COVID-19 work party information page for the summer and fall of 2020. This page will be updated as the regional and Mountaineer guidance changes. We hope you will join us at work parties! Due to the Coronavirus outbreak, we have new protocols that must be enforced at our work parties. We thank you in advance for taking time to learn these and help us all to follow them.
 
 ### Signup
 - You must sign up for work parties. We must maintain accurate lists for contact tracing.
-- Work parties are 1 day events. There may be 2 events per weekend, you can sign up for both.
+- Work parties are 1 day events. There may be multiple events per weekend, you can sign up for more than 1.
 - Overnights at Meany lodge will be tent camping.
 - To organize social distancing, when you sign up for a work party, you will sign up with your 'quarantine unit" (family) for a specific task or project.
-- Please bring a mask for every person in your group. Plan to wear it when entering the lodge and when near others not in your quarantine unit.
+- Bring a mask for every person in your party. Plan to wear it when entering the lodge and when near others not in your quarantine unit.
 
 
 ### Arrival
@@ -24,6 +24,7 @@ We are planning work parties for this summer and fall. We hope you will join us.
 - Tasks will be primarily outdoors.
 - Social distancing rules apply at meal and break times.
 - If you have small people in your family that will have trouble following social distancing rules, we suggest that you join us for work parties next season.
+- At the end of the day, you may be asked if you've had contact with others not in your quarantine unit. A _contact_ is being within 6' of another person for more than 15 minutes.
 
 
 ### Work Party Dates
