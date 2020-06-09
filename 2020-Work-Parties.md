@@ -49,7 +49,7 @@ Sign up at [UPDATE THIS LINK]()
 ---
 ### Committee Notes
 - maintain roster of attendees and contacts, in case tracing is necessary
-- interview parties before leaving
+- interview parties before they leave
 
 #### Fixed Dates
 - Aug 3rd: kitchen floor refinishing, 3-9th: no kitchen traffic
