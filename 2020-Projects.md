@@ -24,7 +24,7 @@
 - [x] Committee Dorm – strobe with delay timer added to emergency lighting for furnace power-outage protection
 
 #### Rick Ingham
-- [ ] Moose - replace plywood bed
+- [ ] Moose - replace plywood bed (mostly done as of 6/8)
 
 #### Norm Vigus
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
