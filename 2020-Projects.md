@@ -85,6 +85,8 @@
 
 #### Beverly Setzer
 - [ ] Generator Hut needs shoring up, rotten support beam.
+- [ ] replacing screws on the stair treads from the family dorm
+- [ ] siding repairs (caulk, paint, misc.)
 
 #### Juniors
 - [x] brush cleanup on Junior trail
