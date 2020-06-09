@@ -13,6 +13,7 @@ This is the Meany Lodge 2020 work party information page for the summer and fall
 - Bring a mask for every person, so you can go inside to use bathrooms and wash up
 - Plan to wear your mask when entering the lodge and when near others not in your quarantine unit.
 - Physical distancing rules apply at meal and break times.
+- All adults must carry either alcohol-based hand sanitizer or biodegradable soap.
 - If you have small people in your family that will have trouble following physical distancing rules, we suggest that you join us for work parties next season.
 
 ### Arrival
