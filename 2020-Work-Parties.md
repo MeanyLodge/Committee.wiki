@@ -16,7 +16,7 @@ This is the Meany Lodge 2020 work party information page for the summer and fall
 - If you have small people in your family that will have trouble following physical distancing rules, we suggest that you join us for work parties next season.
 
 ### Arrival
-- When you arrive we will ask if you have followed the [Mountaineer's Covid-19 protocols](https://www.mountaineers.org/membership/the-mountaineers-covid-19-response)
+- When you arrive we will ask if you have followed the [Mountaineer's Covid-19 Code of Conduct](https://www.mountaineers.org/membership/the-mountaineers-covid-19-response)
 - Parking will be out on the ski hill.
 - You will be greeted by a committee member that will get you organized and started on your task. That person may join your group to assist or teach you the task.
 
