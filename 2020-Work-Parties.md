@@ -58,7 +58,7 @@ Sign up at [UPDATE THIS LINK]()
 - [x] using a chainsaw, cut 10 double-length cottonwood rounds for tables
 - [x] cut single length rounds for chairs.
 - [x] distribute these tables and chairs areas around the lodge, appropriately distanced.
-- arrange dining room tables inside with 6' between seats for inclement weather
+- [ ] arrange dining room tables inside with 6' between seats for inclement weather
 
 #### Restrooms
 - [ ] encourage use of trees
