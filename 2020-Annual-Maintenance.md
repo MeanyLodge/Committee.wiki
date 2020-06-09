@@ -19,9 +19,9 @@
         - [ ] degrease the range hood
     - [x] remind expired food workers to renew their cards
 - [ ] Wood stove: sweep the chimney
-- Generators:
-    - [x] Zoo test & run under load
-    - [ ] Lodge test & run under load
+- Generators
+    - [x] Zoo: test & run under load
+    - [ ] Lodge: test & run under load
 - Water Bars - repair and trench out all existing water bars
     - [ ] on the 420 road
     - [ ] on lodge property
