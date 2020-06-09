@@ -41,4 +41,4 @@
 #### Sleeping
 - Camping is encouraged
 - Under phase 2, we can put two groups/families per dorm, separated by at least 6'.
-- 4 dorms are available, via their outside doors. Zoo and Tow Hut are also covered areas.
+- 3 dorms are available, via their outside doors. Zoo and Tow Hut are also covered areas.
