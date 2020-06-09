@@ -9,8 +9,8 @@ This is the Meany Lodge 2020 work party information page for the summer and fall
 - To organize physical distancing, when you sign up for a work party, you will sign up with your 'quarantine unit" (family) for a specific task or project.
 
 ### Health Items
-- Check your temperature before leaving home. If elevated, stay home.
-- If you've lost your sense of smell, stay home.
+- Check your temperature before leaving home. If elevated, or you have any flu-like symptoms, stay home.
+- If you've recently lost your sense of smell, stay home.
 - Bring a mask for every person, so you can go inside to use bathrooms and wash up
 - Plan to wear your mask when entering the lodge and when near others not in your quarantine unit.
 - Physical distancing rules apply at meal and break times.
