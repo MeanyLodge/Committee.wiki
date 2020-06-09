@@ -6,15 +6,15 @@ This is the Meany Lodge 2020 work party information page for the summer and fall
 - You must sign up for work parties. We must maintain accurate lists for contact tracing.
 - Work parties are 1 day events. There may be multiple events per weekend, you can sign up for more than 1.
 - Overnights at Meany lodge will be tent camping.
-- To organize social distancing, when you sign up for a work party, you will sign up with your 'quarantine unit" (family) for a specific task or project.
+- To organize physical distancing, when you sign up for a work party, you will sign up with your 'quarantine unit" (family) for a specific task or project.
 
 ### Health Items
 - Check your temperature before leaving home. If elevated, stay home.
 - If you've lost your sense of smell, stay home.
 - Bring a mask for every person, so you can go inside to use bathrooms and wash up
 - Plan to wear your mask when entering the lodge and when near others not in your quarantine unit.
-- Social distancing rules apply at meal and break times.
-- If you have small people in your family that will have trouble following social distancing rules, we suggest that you join us for work parties next season.
+- Physical distancing rules apply at meal and break times.
+- If you have small people in your family that will have trouble following physical distancing rules, we suggest that you join us for work parties next season.
 
 ### Arrival
 - When you arrive we will ask if you have followed the [Mountaineer's Covid-19 protocols](https://www.mountaineers.org/membership/the-mountaineers-covid-19-response)
