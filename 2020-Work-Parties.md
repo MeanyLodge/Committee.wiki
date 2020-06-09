@@ -46,7 +46,7 @@ This is the Meany Lodge 2020 work party information page for the summer and fall
 Sign up at [UPDATE THIS LINK]()
 
 
-
+---
 ### Committee Notes
 - maintain roster of attendees and contacts, in case tracing is necessary
 - interview parties before leaving
