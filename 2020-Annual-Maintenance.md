@@ -68,4 +68,4 @@
     - [ ] Propane hut
     - [ ] Tow Hut
 - [ ] Drain and run empty gas pole saws
-- [ ] Reader board on 420 road: transport from lodge to 420 entrance
+- [ ] Reader board on 420 road: transport to 420 entrance
