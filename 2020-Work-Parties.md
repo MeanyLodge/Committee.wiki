@@ -36,9 +36,9 @@ This is the Meany Lodge 2020 work party information page for the summer and fall
 - June 21
     - mow grass around the lodge and on the hill
 - July 2nd (Thu)
-    - felling trees along the driveway
+    - felling trees along the driveway (Rick,___,____)
 - July 3rd (Fri)
-    - felling trees along the driveway
+    - felling trees along the driveway (Rick,___,____)
 - July 4
 - July 5
     - chip the limbs and brush from fallen trees and spread on XC trails
