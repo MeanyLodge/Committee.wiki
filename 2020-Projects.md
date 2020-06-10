@@ -9,7 +9,7 @@
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation  - either with trench or build up a terrace
 - [ ] Cut firewood supply
-    - [ ] Felled tree above swamp: cut into rounds, split, and stack to season.
+    - [ ] Felled noble fir above swamp: cut into rounds and stack to season.
     - [x] Felled trees near diesel hut: cut, split and stacked near lodge
 
 #### Michael Moreland
