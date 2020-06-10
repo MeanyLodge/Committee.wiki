@@ -34,6 +34,7 @@ This is the Meany Lodge 2020 work party information page for the summer and fall
 ### Work Party Dates
 - June 20
 - June 21
+    - mow grass around the lodge and on the hill
 - July 2nd (Thu)
     - felling trees along the driveway
 - July 3rd (Fri)
