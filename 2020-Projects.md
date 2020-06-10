@@ -17,7 +17,7 @@
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
 - [x] Staircase Fire Door – new counter-weight installed with spring-arrest and turnbuckle adjustment (for future maintenance) so door centers on frame opening.
-- [ ] Extending conduit for electro-magnetic release.
+- [x] Extending conduit for electro-magnetic release.
 - [x] Jim’s Den – conduit work for fire-alarm system and emergency lighting.
 - [x] Emergency Lighting moved in Entrance Hall for new glove dryer.
 - [x] First Aid Room – north wall cleared for new control centre
