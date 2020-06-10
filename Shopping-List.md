@@ -3,9 +3,8 @@
 * [ ] circular saw blade(s)
     * size, 6-1/2 or 7-1/4"?
 * [ ] silicon caulk, clear
-* [ ] drinking fountain & water bottle filler
-    - requirements: we can drain it when closing the lodge
-    - idea: acquire one used, then plumb it to meet our needs
+* [ ] prep sink to install at coffee/drink station
+    - requirements: drains when closing the lodge in winter
 * [ ] commons area windows [#11](https://github.com/MeanyLodge/Committee/issues/11)
 
 
