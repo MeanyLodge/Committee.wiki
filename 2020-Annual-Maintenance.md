@@ -19,6 +19,8 @@
         - [x] purchase degreaser to remove more of the gunk in other areas
         - [ ] degrease the range hood
     - [x] remind expired food workers to renew their cards
+    - [ ] vacuum dust from fridge coils
+    - [ ] perform dryer maintenance & desiccant replacement
 - Generators
     - [x] Zoo: test & run under load
     - [ ] Lodge: test & run under load
