@@ -30,10 +30,10 @@
 - [ ] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
 - Fuel
-    - [ ] purchase diesel fuel: presently 17.5" of 46" tank. Gage reads 3/8, [tank size is 1,000 gallons](https://meanylodge.github.io/Diesel-Hut).
+    - [ ] purchase diesel fuel: presently 17.5" of 46" tank. Gage reads 3/8, [tank size is 1,000 gallons](https://meanylodge.github.io/Diesel-Hut). From 0-100 gallons.
     - purchase gasoline
         - [ ] cat house tank: 25.5" of 46"
-        - [ ] diesel hut tank: 23" of 46"
+        - [x] diesel hut tank: 23" of 46" (plenty)
     - [ ] purchase propane
 - Snow Machines
     - [ ] oil and grease
