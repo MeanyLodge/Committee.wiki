@@ -4,7 +4,7 @@
 - [x] Firewood - transported rounds from top 'o hill into "sunning positions."
 - [x] Fire safety: remove all wood and wooden debris from a 20' perimeter around the lodge
 - [x] Reader board on 420 road: transport up to the lodge
-- [ ] sweep the chimney
+- [ ] Wood stove: sweep the chimney
 
 ### Summer / Fall
 - Fire Safety
@@ -19,7 +19,6 @@
         - [x] purchase degreaser to remove more of the gunk in other areas
         - [ ] degrease the range hood
     - [x] remind expired food workers to renew their cards
-- [ ] Wood stove: sweep the chimney
 - Generators
     - [x] Zoo: test & run under load
     - [ ] Lodge: test & run under load
