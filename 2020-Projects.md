@@ -4,7 +4,7 @@
 - [ ] Bridge over tombstone canyon from South is eroding and needs repair.
 
 #### Alex de Clerk
-- [ ] Replace Tomcat Differential
+- [ ] Replace Tomcat Differential (Jun 27, 28)
 
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation  - either with trench or build up a terrace
