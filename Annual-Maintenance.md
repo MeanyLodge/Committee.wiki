@@ -1,7 +1,8 @@
 This list is a template. At the beginning of each year, we copy it. Make changes here to affect the checklist in future years.
 
-### Early Summer
+### Spring / Early Summer
 - [ ] Firewood - split and stack outdoors, so the summer sun seasons it
+- [ ] Carpenter ant control around the lodge
 
 ### Summer / Fall
 - [ ] Fire exit signs - replace batteries. Change north batteries on even years, south on odd years.
