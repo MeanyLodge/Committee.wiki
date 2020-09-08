@@ -4,8 +4,8 @@
 - [x] Firewood - transported rounds from top 'o hill into "sunning positions."
 - [x] Fire safety: remove all wood and wooden debris from a 20' perimeter around the lodge
 - [x] Reader board on 420 road: transport up to the lodge
-- [ ] Wood stove: sweep the chimney
-- [ ] carpenter ant control around the lodge
+- [x] Wood stove: sweep the chimney (Aug 29)
+- [x] carpenter ant control around the lodge
 
 ### Summer / Fall
 - Fire Safety
@@ -15,23 +15,23 @@
     - [ ] Mow grass around lodge and on the hill
 - Kitchen:
     - [ ] stove/range annual maintenance
-    - [ ] range hood
+    - [x] range hood
         - [x] do a "first pass" cleaning of the range hood. Removed exhaust grills and cleaned off bulk gunk with flat edged spatula
         - [x] purchase degreaser to remove more of the gunk in other areas
-        - [ ] degrease the range hood
+        - [x] degrease the range hood
     - [x] remind expired food workers to renew their cards
     - fridge
-        - [ ] vacuum dust from coils
-        - [ ] perform dryer maintenance & desiccant replacement
+        - [x] vacuum dust from coils
+        - [x] perform dryer maintenance & desiccant replacement
 - Generators
     - [x] Zoo: test & run under load
     - [ ] Lodge: test & run under load
 - Water Bars - repair and trench out all existing water bars
-    - [ ] on the 420 road
-    - [ ] on lodge property
+    - [x] on the 420 road
+    - [x] on lodge property
 - [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
 - [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
-- [ ] inspect and refill mouse traps
+- [x] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
 - Fuel
     - [ ] purchase diesel fuel: presently 17.5" of 46" tank. Gage reads 3/8, [tank size is 1,000 gallons](https://meanylodge.github.io/Diesel-Hut). From 0-100 gallons.
@@ -45,10 +45,14 @@
 
 ### Late Fall
 - Rope Tows (all 3)
-    - [ ] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
-    - [ ] Add 'Benite' to wheels to improve snow & ice shedding. Needs coordination to take the ropes off their respective pulleys/wheels.
+    - [x] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
+    - [x] Add 'Benite' to wheels to improve snow & ice shedding. Needs coordination to take the ropes off their respective pulleys/wheels.
 - [ ] Firewood - move seasoned wood into the wood shed
 - [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
+- [x] Torque thru bolts on idler and bull wheels
+- [x] Inspect all wooden wheels for cracks and other defects
+- Mach
+    - [x] torque universal bolts on drive shaft
 - Water System
     - [ ] Dam - clean out
     - [ ] Change water filters, ask Phil
