@@ -4,11 +4,11 @@
 - [ ] Bridge over tombstone canyon from South is eroding and needs repair.
 
 #### Alex de Clerk
-- [ ] Replace Tomcat Differential (Jun 27, 28)
+- [x] Replace Tomcat Differential (Jun 27, 28)
 
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation  - either with trench or build up a terrace
-- [ ] Cut firewood supply
+- [x] Cut firewood supply
     - [ ] Felled noble fir above swamp: cut into rounds and stack to season.
     - [x] Felled trees near diesel hut: cut, split and stacked near lodge
 
@@ -24,15 +24,15 @@
 - [x] Committee Dorm – strobe with delay timer added to emergency lighting for furnace power-outage protection
 
 #### Rick Ingham
-- [ ] Moose - replace plywood bed (mostly done as of 6/8)
+- [x] Moose - replace plywood bed (mostly done as of 6/8)
 
 #### Norm Vigus
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
-- [ ] Replace Worm tow Bull and Idler wheels, Tacoma Steel quote $300
+- [x] Replace Worm tow Bull and Idler wheels, Tacoma Steel quote $300
 
 #### Nigel Steere
-- [ ] Super Worm & Turtle Bull & Idler wheels
-- [ ] Super Worm wheel got split - needs re-gluing.
+- [x] Super Worm & Turtle Bull & Idler wheels
+- [x] Super Worm wheel got split - needs re-gluing.
 
 #### Jim Fahey
 - [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
@@ -44,8 +44,8 @@
     - [ ] consider adding mill pond liner to allow easier cleaning
     - [ ] design and install clean out valve
 - Turtle Tow
-    - [ ] drill new hole in "I" beam to hold tow lower for low snow levels
-    - [ ] design better belt holding system on drive belt
+    - [x] drill new hole in "I" beam to hold tow lower for low snow levels
+    - [x] design better belt holding system on drive belt
 - [ ] Kitchen, fix faucet by window
 - [ ] Design and install new propane powered generator for lodge
 - [ ] Replace the Mach rope
@@ -53,24 +53,24 @@
 #### Matt Simerson
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
 - [ ] insulate wood shed, cannot use styrofoam or batting because of hornets/insects
-- [ ] build a glove/mitten drying rack
+- [x] build a glove/mitten drying rack
 - [ ] build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [x] recover wood used in construction of snow bridge at skiers pickup
 - [ ] caulk unused screw holes in roof of Pump House.
-- [ ] install exterior motion light on Pump House
+- [x] install exterior motion light on Pump House
 - [x] rolled the hitch of [Pack-Rat's](https://meanylodge.github.io/Pack-Rat) roller out of the driveway
 - [x] replaced decayed guard rail on Tow Hut platform
 - [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 
 #### Maud de Bel
 - Paint exterior of buildings
-    - [ ] Mach tow hut
-    - [ ] Lodge (top)
+    - [x] Mach tow hut
+    - [x] Lodge (top)
 
 #### Shawn Bertagnole
-- [ ] seal the washroom countertop
-- [ ] backspash for the washroom counter
-- [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2yrs of wood
+- [x] seal the washroom countertop
+- [x] backspash for the washroom counter
+- [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2 yrs of wood
 
 #### Dave Claar
 - [ ] Brush 420 Rd, clean ditches, fill potholes
@@ -81,13 +81,13 @@
 
 #### Patti Polinsky
 - [ ] Wash through at Skiers Pick-up, there is a culvert ~25-50ft from the washout (towards I-90) that probably needs to be cleaned out (UPDATE: culvert has some sediment, could use cleaning, but bigger problem is that its uphill from the 2-track that water was flowing down this winter. Regrading of that 2-track is needed)
-- [ ] Thoroughly clean kitchen and dining room floors (Aug 2nd)
-- [ ] Refinish the kitchen floor (Aug 3rd)
+- [x] Thoroughly clean kitchen and dining room floors (Aug 2nd)
+- [x] Refinish the kitchen floor (Aug 3rd)
 
 #### Beverly Setzer
-- [ ] Generator Hut needs shoring up, rotten support beam.
-- [ ] replacing screws on the stair treads from the family dorm
-- [ ] siding repairs (caulk, paint, misc.)
+- [x] Generator Hut needs shoring up, rotten support beam.
+- [x] replacing screws on the stair treads from the family dorm
+- [x] siding repairs (caulk, paint, misc.)
 
 #### Juniors
 - [x] brush cleanup on Junior trail
