@@ -30,7 +30,7 @@
     - [x] on the 420 road
     - [x] on lodge property
 - [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
-- [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
+- [x] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [x] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
 - Fuel
@@ -47,7 +47,7 @@
 - Rope Tows (all 3)
     - [x] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
     - [x] Add 'Benite' to wheels to improve snow & ice shedding. Needs coordination to take the ropes off their respective pulleys/wheels.
-- [ ] Firewood - move seasoned wood into the wood shed
+- [x] Firewood - move seasoned wood into the wood shed
 - [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
 - [x] Torque thru bolts on idler and bull wheels
 - [x] Inspect all wooden wheels for cracks and other defects
@@ -62,7 +62,7 @@
 ### Prior to Mushroom weekend
 - [ ] Clean and empty the [Zoo](https://meanylodge.github.io/Zoo)
 - [ ] Set up plywood tables atop sawhorses, as many as we can find
-- [ ] Clean the [Lodge](https://meanylodge.github.io/Lodge)
+- [x] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
 ### Last work party
 - [ ] Hang all three ropes high, tied off with hooks to prevent blowing out of hooks
