@@ -10,7 +10,7 @@
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation  - either with trench or build up a terrace
 - [x] Cut firewood supply
-    - [ ] Felled noble fir above swamp: cut into rounds and stack to season.
+    - [x] Felled noble fir above swamp: cut into rounds and stack to season.
     - [x] Felled trees near diesel hut: cut, split and stacked near lodge
 
 #### Michael Moreland
@@ -63,7 +63,12 @@
 - [x] replaced decayed guard rail on Tow Hut platform
 - [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 - [x] correct improper 240V Zoo wiring
-- [x] Project WiFi
+- [x] Project WiFi, property signal survey (April), procure equipment (June), install (Aug)
+- [x] Create [Meany History site](https://meanylodge.github.io)
+- [x] clean up stacked wood at top of the Lane
+- [x] screw together chimney pipes in the telephone cabin
+
+
 
 #### Maud de Bel
 - Paint exterior of buildings
@@ -91,6 +96,7 @@
 - [x] Generator Hut needs shoring up, rotten support beam.
 - [x] replacing screws on the stair treads from the family dorm
 - [x] siding repairs (caulk, paint, misc.)
+- [x] Paint the kitchen
 
 #### Juniors
 - [x] brush cleanup on Junior trail
