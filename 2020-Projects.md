@@ -3,6 +3,7 @@
 #### Needs a Sponsor
 - [ ] Bridge over tombstone canyon from South is eroding and needs repair.
 - [x] Replaced tracks on TomCat
+- [x] Deep kitchen cleaning
 
 #### Alex de Clerk
 - [x] Replace Tomcat Differential (Jun 27, 28)
@@ -54,14 +55,14 @@
 #### Matt Simerson
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
-- [x] build a glove/mitten drying rack
+- [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 - [ ] build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
-- [x] recover wood used in construction of snow bridge at skiers pickup
 - [ ] caulk unused screw holes in roof of Pump House.
+- [x] build a glove/mitten drying rack
+- [x] recover wood used in construction of snow bridge at skiers pickup
 - [x] install exterior motion light on Pump House
 - [x] rolled the hitch of [Pack-Rat's](https://meanylodge.github.io/Pack-Rat) roller out of the driveway
 - [x] replaced decayed guard rail on Tow Hut platform
-- [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 - [x] correct improper 240V Zoo wiring
 - [x] Project WiFi, property signal survey (April), procure equipment (June), install (Aug)
 - [x] Create [Meany History site](https://meanylodge.github.io)
