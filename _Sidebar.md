@@ -1,5 +1,5 @@
 #### 2021
-- [2021 Projects](2021-Projects)
+- [Projects](2021-Projects)
 
 #### 2020
 - [Annual Maint.](2020-Annual-Maintenance)
