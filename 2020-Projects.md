@@ -2,6 +2,7 @@
 
 #### Needs a Sponsor
 - [ ] Bridge over tombstone canyon from South is eroding and needs repair.
+- [x] Replaced tracks on TomCat
 
 #### Alex de Clerk
 - [x] Replace Tomcat Differential (Jun 27, 28)
@@ -62,6 +63,7 @@
 - [x] replaced decayed guard rail on Tow Hut platform
 - [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 - [x] correct improper 240V Zoo wiring
+- [x] Project WiFi
 
 #### Maud de Bel
 - Paint exterior of buildings
