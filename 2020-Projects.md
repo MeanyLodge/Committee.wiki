@@ -58,6 +58,7 @@
 - [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 - [ ] build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] caulk unused screw holes in roof of Pump House.
+- [x] upgrade ventilation in bathrooms
 - [x] build a glove/mitten drying rack
 - [x] recover wood used in construction of snow bridge at skiers pickup
 - [x] install exterior motion light on Pump House
