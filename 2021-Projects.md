@@ -1,15 +1,15 @@
 ### Project Lead, Description
 
 #### Needs a Project Leader
-- [ ] Bridge over tombstone canyon from South is eroding and needs repair.
+- [x] Bridge over tombstone canyon from South is eroding and needs repair.
 - [ ] New mountaineers sign (current one broken during 2020 tree felling)
-- [ ] FUNDED: fastener replacement on our roof
+- [x] FUNDED: fastener replacement on our roof
 - [ ] FUNDED: repair conduit on power pole next to lodge
 
 
 #### Matt, Josh, Bev, ...
 
-- [ ] FUNDED: rebuild the tunnel/front door deck & stairs [#12](https://github.com/MeanyLodge/Committee/issues/12)
+- [x] rebuild the tunnel/front door deck & stairs [#12](https://github.com/MeanyLodge/Committee/issues/12)
 
 
 #### Alex de Clerk
@@ -42,9 +42,9 @@
     - [ ] Water pipe inside dam failing, needs attention
     - [ ] consider adding mill pond liner to allow easier cleaning
     - [ ] design and install clean out valve
-- [ ] Kitchen, fix faucet by window
+- [x] Kitchen, fix faucet by window
 - [ ] Design and install new propane powered generator for lodge
-- [ ] Replace the Mach rope
+- [x] Replace the Mach rope
 
 #### Matt Simerson
 - [ ] FUNDED: build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
