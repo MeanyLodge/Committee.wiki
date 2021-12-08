@@ -12,7 +12,7 @@ Matt S  | Race     | fast   | :heavy_check_mark: | 1 mid, 1 end       |
 Shane F | Race     | fast   | :white_check_mark: | 1 mid, some ends   |
 Doug O  | Race     | fast   | :heavy_check_mark: | weekends           |
 Maud D  | Race     | fast   | :heavy_check_mark: | 
-Dan N   | Race     | steady | :heavy_check_mark: | M,T,Th
+Dan N   | Race     | steady | :heavy_check_mark: | M,T,Th only        |
 Bev S   | SkiMo    | steady | :heavy_check_mark: | 
 Sunny D | SkiMo    | fast   | :heavy_check_mark: |                    |
 Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
