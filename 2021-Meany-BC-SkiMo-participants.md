@@ -10,3 +10,12 @@ Dan N   | Racer    | steady | :heavy_check_mark: | M,T,Th
 Bev S   | SkiMo    | steady | :heavy_check_mark: | 
 Sunny D | SkiMo    | fast   | :heavy_check_mark: |                    |
 Barb S  | SkiMo    | steady | :heavy_check_mark: |      |
+
+### Invited, no response yet
+
+- Greg T
+- Katie D
+- Katie F
+- Tony D
+- Amy D
+- Kelly
