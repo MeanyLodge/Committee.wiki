@@ -25,3 +25,4 @@ Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
 - Tony D
 - Amy D
 - Kelly
+- Adam J
