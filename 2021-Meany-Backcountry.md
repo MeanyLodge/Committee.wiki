@@ -19,13 +19,7 @@ Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
 
 ### Invited, no response yet
 
-- Greg T
-- Katie D
-- Katie F
-- Tony D
-- Amy D
-- Kelly
-- Adam J
+- Greg T, Katie D, Katie F, Tony D, Amy D, Kelly, Adam J
 
 ### Odds and Ends
 
