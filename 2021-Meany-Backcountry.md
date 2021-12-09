@@ -19,7 +19,7 @@ Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
 
 ### Contact
 
-- [skimo@googlegroups.com](https://groups.google.com/g/skimo), skimo@googlegroups.com
+- [skimo@googlegroups.com](https://groups.google.com/g/skimo)
 
 ### Invited, no response yet
 
