@@ -17,6 +17,10 @@ Bev S   | SkiMo    | steady | :heavy_check_mark: |
 Sunny D | SkiMo    | fast   | :heavy_check_mark: |                    |
 Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
 
+### Contact
+
+- [skimo@googlegroups.com](mailto://skimo@googlegroups.com)
+
 ### Invited, no response yet
 
 - Greg T, Katie D, Katie F, Tony D, Amy D, Kelly, Adam J
