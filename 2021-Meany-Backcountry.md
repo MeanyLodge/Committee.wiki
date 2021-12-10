@@ -24,7 +24,7 @@ Kelly R | Curious  | ?      | ?                  |                    |
 
 ### Invited, no response yet
 
-- Greg T, Katie D, Katie F, Tony D, Amy D, Kelly, Adam J
+- Greg T, Katie D, Katie F, Tony D, Amy D, Adam J
 
 ### Odds and Ends
 
