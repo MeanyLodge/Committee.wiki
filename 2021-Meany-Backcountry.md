@@ -16,6 +16,7 @@ Dan N   | Race     | steady | :heavy_check_mark: | M,T,Th only        |
 Bev S   | SkiMo    | steady | :heavy_check_mark: | 
 Sunny D | SkiMo    | fast   | :heavy_check_mark: | Weekends, Weekdays starting in April |
 Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
+Kelly R | Curious  | ?      | ?                  |                    |
 
 ### Contact
 
