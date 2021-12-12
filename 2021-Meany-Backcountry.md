@@ -17,7 +17,7 @@ Bev S   | SkiMo    | steady | :heavy_check_mark: |
 Sunny D | SkiMo    | fast   | :heavy_check_mark: | Weekends, Weekdays starting in April |
 Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
 Kelly R | Curious  | ?      | ?                  |                    |
-Jim F   | SkiMo    | steady | :heavy_check_mark: |    | 
+Jim F   | SkiMo    | steady | :white_check_mark: |  | 
 
 
 ### Contact
