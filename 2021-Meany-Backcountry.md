@@ -18,6 +18,7 @@ Sunny D | SkiMo    | fast   | :heavy_check_mark: | Weekends, Weekdays starting i
 Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
 Kelly R | Curious  | ?      | ?                  |                    |
 Jim F   | SkiMo    | steady | :white_check_mark: |  | 
+Sarah S | SkiMo    |        | :heavy_check_mark: |                    |
 
 
 ### Contact
