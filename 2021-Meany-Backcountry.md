@@ -19,6 +19,7 @@ Barb S  | SkiMo    | steady | :heavy_check_mark: |                    |
 Kelly R | Curious  | ?      | ?                  |                    |
 Jim F   | SkiMo    | steady | :white_check_mark: |  | 
 Sarah S | SkiMo    |        | :heavy_check_mark: |                    |
+Greg T  | Race     |        | :heavy_check_mark: |                    |
 
 
 ### Contact
@@ -27,7 +28,7 @@ Sarah S | SkiMo    |        | :heavy_check_mark: |                    |
 
 ### Invited, no response yet
 
-- Greg T, Katie D, Katie F, Tony D, Amy D, Adam J
+- Katie D, Katie F, Tony D, Amy D, Adam J
 
 ### Odds and Ends
 
