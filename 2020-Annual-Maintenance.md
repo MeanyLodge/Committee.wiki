@@ -32,9 +32,9 @@
 - [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
 - [x] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [x] inspect and refill mouse traps
-- [ ] refill mouse poison dispensers
+- [x] refill mouse poison dispensers
 - Fuel
-    - [ ] purchase diesel fuel: presently 17.5" of 46" tank. Gage reads 3/8, [tank size is 1,000 gallons](https://meanylodge.github.io/Diesel-Hut). From 0-100 gallons.
+    - [x] purchase diesel fuel: presently 17.5" of 46" tank. Gage reads 3/8, [tank size is 1,000 gallons](https://meanylodge.github.io/Diesel-Hut). From 0-100 gallons.
     - purchase gasoline
         - [x] cat house tank: 25.5" of 46"
         - [x] diesel hut tank: 23" of 46" (plenty)
@@ -61,7 +61,7 @@
 
 ### Prior to Mushroom weekend
 - [x] Clean and empty the [Zoo](https://meanylodge.github.io/Zoo)
-- [ ] Set up plywood tables atop sawhorses, as many as we can find
+- [x] Set up plywood tables atop sawhorses, as many as we can find
 - [x] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
 ### Last work party
@@ -72,8 +72,8 @@
 - [x] Clean and make ready for winter:
     - [x] Cat House
     - [x] Zoo
-    - [ ] Basement
-    - [ ] Propane hut
+    - [x] Basement
+    - [x] Propane hut
     - [x] Tow Hut
-- [ ] Drain and run empty gas pole saws
+- [x] Drain and run empty gas pole saws
 - [x] Reader board on 420 road: transport to 420 entrance
