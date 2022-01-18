@@ -12,9 +12,6 @@
 - [x] rebuild the tunnel/front door deck & stairs [#12](https://github.com/MeanyLodge/Committee/issues/12)
 
 
-#### Alex de Clerk
-
-
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation - either with trench or build up a terrace
 
