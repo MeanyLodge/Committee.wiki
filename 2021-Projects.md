@@ -31,8 +31,6 @@
 #### Norm Vigus
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meanities know WTF they are looking at
 
-#### Nigel Steere
-
 #### Jim Fahey
 - [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
 - [ ] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
@@ -56,21 +54,15 @@
 - [ ] caulk unused screw holes in roof of Pump House.
 
 
-#### Maud de Bel
-
 #### Shawn Bertagnole
 - [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2 yrs of wood
 
 #### Dave Claar
-- [ ] Brush 420 Rd, clean ditches, fill potholes
+- [x] Brush 420 Rd, clean ditches, fill potholes
 - [ ] Mark trees on XC trails for removal, remove if time permits
 - [ ] Install new culverts on Nikki's to improve drainage
-- [ ] Work with Mike L on zoo Addition. [#14](https://github.com/MeanyLodge/Committee/issues/14)
-- [ ] Culvert near [Pump House](https://meanylodge.github.io/Pump-House)
-
-#### Patti Polinsky
-
-#### Beverly Setzer
+- [x] Work with Mike L on zoo Addition. [#14](https://github.com/MeanyLodge/Committee/issues/14)
+- [x] Culvert near [Pump House](https://meanylodge.github.io/Pump-House)
 
 
 ###### Sources
