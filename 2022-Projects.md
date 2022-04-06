@@ -3,7 +3,7 @@
 #### Needs a Project Leader
 - [ ] New mountaineers sign (current one broken during 2020 tree felling)
 - [ ] FUNDED: repair conduit on power pole next to lodge
-- [ ] repair damaged power line 
+- [ ] repair [damaged power line](https://github.com/MeanyLodge/Committee/issues/20)
 
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation - either with trench or build up a terrace
