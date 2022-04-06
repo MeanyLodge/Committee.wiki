@@ -6,7 +6,7 @@
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
 
 #### Phil Christy
-- [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation - either with trench or build up a terrace
+- [ ] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
 
 
 #### Michael Moreland
@@ -23,10 +23,7 @@
 - [ ] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
 - Ski Hill
     - [ ] Need new required safety signs
-- Dam
-    - [ ] Water pipe inside dam failing, needs attention
-    - [ ] consider adding mill pond liner to allow easier cleaning
-    - [ ] design and install clean out valve
+- Dam repair [#25](https://github.com/MeanyLodge/Committee/issues/25)
 - [ ] Design and install new propane powered generator for lodge
 
 #### Matt Simerson
