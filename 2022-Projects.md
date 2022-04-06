@@ -1,7 +1,6 @@
 ### Project Lead, Description
 
 #### Needs a Project Leader
-- [ ] New mountaineers sign (current one broken during 2020 tree felling)
 - [ ] FUNDED: repair conduit on power pole next to lodge
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
 
@@ -37,6 +36,7 @@
 
 #### Shawn Bertagnole
 - [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2 yrs of wood
+- [x] New mountaineers sign (current one broken during 2020 tree felling) Shawn
 
 #### Dave Claar
 - [x] Brush 420 Rd, clean ditches, fill potholes
