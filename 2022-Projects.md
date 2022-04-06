@@ -19,11 +19,10 @@
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meany-ites know what they are looking at
 
 #### Jim Fahey
-- [ ] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
-- [ ] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
-- Ski Hill
-    - [ ] Need new required safety signs
-- Dam repair [#25](https://github.com/MeanyLodge/Committee/issues/25)
+- [x] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
+- [x] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
+- [ ] Ski Hill, needs new required safety signs
+- [ ] Dam repair [#25](https://github.com/MeanyLodge/Committee/issues/25)
 - [ ] Design and install new propane powered generator for lodge
 
 #### Matt Simerson
