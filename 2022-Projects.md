@@ -1,7 +1,7 @@
 ### Project Lead, Description
 
 #### Needs a Project Leader
-- [ ] FUNDED: repair conduit on power pole next to lodge [#20](https://github.com/MeanyLodge/Committee/issues/20)
+- [ ] FUNDED: repair conduit on power pole next to lodge
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
 
 #### Phil Christy
