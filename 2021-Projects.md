@@ -13,7 +13,7 @@
 
 
 #### Phil Christy
-- [ ] Water line between Dam & Cistern subject to freezing, bury under soil for added insulation - either with trench or build up a terrace
+- [ ] Water line between Dam & Cistern subject to freezing, [#25](https://github.com/MeanyLodge/Committee/issues/25)
 
 
 #### Michael Moreland
