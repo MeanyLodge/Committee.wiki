@@ -25,7 +25,7 @@
 - [ ] Design and install new propane powered generator for lodge
 
 #### Matt Simerson
-- [ ] FUNDED: build retaining wall along the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
+- [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] FUNDED: Replace kitchen window broken by winter snow
 - [ ] FUNDED: Replace broken office window
 - [ ] Replace small window on stairs going up to cut down the cold air from around the window
