@@ -62,6 +62,4 @@
 - [ ] Set up plywood tables atop sawhorses
 - [ ] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
-### Last work party
-
-See the list [here](https://github.com/MeanyLodge/Committee/wiki/TODO:-Last-Work-Party)
+### Last work party [list here](https://github.com/MeanyLodge/Committee/wiki/TODO:-Last-Work-Party)
