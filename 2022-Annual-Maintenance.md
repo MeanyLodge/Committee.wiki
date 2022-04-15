@@ -63,15 +63,4 @@
 - [ ] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
 ### Last work party
-- [ ] Hang all three ropes high, tied off with hooks to prevent blowing out of hooks
-- [ ] Hang Mach’s third extra rope hook at ¾ point in the trees
-- [ ] Hang Mach rope at top of hill at the safety gate
-- [ ] Tie up all three safety gate chains to tow rope to prevent them from becoming buried in snow
-- [ ] Clean and make ready for winter:
-    - [ ] Cat House
-    - [ ] Zoo
-    - [ ] Basement
-    - [ ] Propane hut
-    - [ ] Tow Hut
-- [ ] Drain and run empty gas pole saws
-- [ ] Reader board on 420 road: transport to 420 entrance
+See [here](https://github.com/MeanyLodge/Committee/wiki/TODO:-Last-Work-Party)
