@@ -63,4 +63,5 @@
 - [ ] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
 ### Last work party
-See [here](https://github.com/MeanyLodge/Committee/wiki/TODO:-Last-Work-Party)
+
+See the list [here](https://github.com/MeanyLodge/Committee/wiki/TODO:-Last-Work-Party)
