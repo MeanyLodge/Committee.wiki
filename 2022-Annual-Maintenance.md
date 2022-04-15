@@ -6,7 +6,6 @@
 - [ ] Reader board on 420 road: transport up to the lodge
 - [ ] Wood stove: sweep the chimney
 - [ ] carpenter ant control around the lodge
-- [ ] replace damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
 
 ### Summer / Fall
 - Fire Safety
