@@ -28,7 +28,6 @@
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] FUNDED: Replace kitchen window broken by winter snow
 - [ ] FUNDED: Replace broken office window
-- [ ] Replace small window on stairs going up to cut down the cold air from around the window
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
 - [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 - [ ] caulk unused screw holes in roof of Pump House.
