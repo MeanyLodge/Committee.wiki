@@ -8,3 +8,5 @@
 |**2016**|1,741.45       |2,370.50   |2,040.89             |833.42   |
 |**2015**|1,526.11       |399.70     |3,418.12             |388.96   |
 |**2014**|               |3,771.87   |3,498.39             |         |
+
+Note: the 2014/2015 data is a little less tidy as the Mountaineers was moving from one accounting system to another.
