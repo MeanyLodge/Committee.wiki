@@ -1,8 +1,7 @@
 
 ### Spring / Early Summer
 - [ ] Firewood - split and stack outdoors, so the summer warmth seasons it
-- [ ] Firewood - transport felled trees along 420 to campus
-- [ ] Fire safety: remove all wood and wooden debris from a 30' perimeter around the lodge
+- [ ] Fire safety: remove all wood and woody debris from a 100' perimeter around the lodge
 - [ ] Reader board on 420 road: transport up to the lodge
 - [ ] Wood stove: sweep the chimney
 - [ ] carpenter ant control around the lodge
