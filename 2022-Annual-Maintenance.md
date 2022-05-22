@@ -4,7 +4,9 @@
 - [ ] Fire safety: remove all wood and woody debris from a 100' perimeter around the lodge
 - [ ] Reader board on 420 road: transport up to the lodge
 - [ ] Wood stove: sweep the chimney
-- [ ] carpenter ant control around the lodge
+- [ ] carpenter ant control around the lodge and power poles
+- [ ] carpenter ant control around the power poles
+
 
 ### Summer / Fall
 - Fire Safety
