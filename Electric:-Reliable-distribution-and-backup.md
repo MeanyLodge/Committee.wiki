@@ -24,8 +24,8 @@
         - Requires a building, near Tow Hut & Diesel Hut
             - houses generator and transfer switch
     - One large (50KVA) generator
-        - requires disconnects from PSE, then...
-        - backfeed power from Lodge area
+        - requires disconnecting 7.2kV line from PSE, then...
+        - backfeed the entire campus
 - We can fit a 15-20kVA generator in the generator hut
 
 ### Phase: 1Ø or 3Ø
