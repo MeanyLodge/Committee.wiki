@@ -9,7 +9,7 @@
     - pro: replacement aluminum wire is cheap
     - pro: much easier and faster to diagnose and repair
     - con: highly susceptible to damage by trees
-    - con: maintenance costs are much higher (tree trimming, ground clearing, pole replacement, exposed components)
+    - con: maintenance costs of tree trimming, ground clearing, pole replacement, exposed component wear
     - con: risk, a fallen line to harm humans and start a forest fire
 - Underground
     - pro: reliability, much less likely to get damaged
