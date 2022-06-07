@@ -24,15 +24,14 @@
         - Requires a building, near Tow Hut & Diesel Hut
             - houses generator and transfer switch
     - One large (50KVA) generator
-        - requires disconnects from PSE
-        - backfeed power from Lodge area generator
+        - requires disconnects from PSE, then...
+        - backfeed power from Lodge area
+- We can fit a 15-20kVA generator in the generator hut
 
-- We can fit a 
+### Phase: 1Ø or 3Ø
 
-### 1Ø or 3Ø Power
-
-- 3Ø is better for powering rope tow motors, BEV chargers (esp. for more than one), and ...
-
+- 3Ø is better for powering rope tow motors, BEV chargers (esp. for more than one)
+- But if 3Ø is at 105kV, then we need a crazy expensive transformer
 
 
 
