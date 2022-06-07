@@ -25,8 +25,9 @@
             - houses generator and transfer switch
     - One large (50KVA) generator
         - requires disconnecting 7.2kV line from PSE, then...
-        - backfeed the entire campus
+        - generator feeds the entire campus
 - We can fit a 15-20kVA generator in the generator hut
+- We don't have a place for a generator near the Tow Hut
 
 ### Phase: 1Ø or 3Ø
 
