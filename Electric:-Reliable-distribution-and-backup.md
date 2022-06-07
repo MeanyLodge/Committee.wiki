@@ -32,7 +32,7 @@
 ### Phase: 1Ø or 3Ø
 
 - 3Ø is better for powering rope tow motors, BEV chargers (esp. for more than one)
-- But if 3Ø is at 105kV, then we need a crazy expensive transformer
+- If 3Ø is at 105kV, then we need a crazy expensive transformer
 
 
 ----
