@@ -16,6 +16,11 @@
     - con: cost to install is ~2-3X higher
     - pro: cost to maintain is much less
 
+### Voltage
+
+We currently distribute at 7,200 volts. This is very efficient and AWG #2 provides excessively adequate carrying capacity. We could distribute at 400-600V, which would require much larger (AWG #4/0) and more expensive cable.
+
+<img src="https://github.com/MeanyLodge/meanylodge.github.com/blob/master/reference/2022-Power-Proposal-575V.jpg">
 
 ### Backup Power
 
