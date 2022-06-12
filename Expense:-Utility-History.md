@@ -11,4 +11,4 @@
 
 ## Notes
 * the 2014/2015 data is a little less tidy as the Mountaineers was moving from one accounting system to another.
-* Gasoline and propane are purchased in the fall, based on anticipated future usage.
+* Gasoline, diesel, and propane are purchased in the fall, based on anticipated future usage.
