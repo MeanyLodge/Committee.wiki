@@ -9,4 +9,6 @@
 |**2015**|1,526.11       |399.70     |3,418.12             |388.96   |
 |**2014**|               |3,771.87   |3,498.39             |         |
 
-Note: the 2014/2015 data is a little less tidy as the Mountaineers was moving from one accounting system to another.
+## Notes
+* the 2014/2015 data is a little less tidy as the Mountaineers was moving from one accounting system to another.
+* Gasoline and propane are purchased in the fall, based on anticipated future usage.
