@@ -1,8 +1,10 @@
 ### Project Lead, Description
 
 #### Needs a Project Leader
-- [ ] FUNDED: repair conduit on power pole next to lodge
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
+
+#### Michael Froebe
+- [ ] FUNDED: repair conduit on power pole next to lodge
 
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
