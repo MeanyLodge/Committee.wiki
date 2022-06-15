@@ -8,11 +8,14 @@
 - [ ] FUNDED: Replace kitchen window broken by winter snow
 - [ ] Leaking kitchen sink drains [#33](https://github.com/MeanyLodge/Committee/issues/33)
 
-#### Phil Christy
-- [ ] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
+#### Rick Ingham
+- [ ] Yeti won't shift into reverse [#30](https://github.com/MeanyLodge/Committee/issues/30)
 
 #### Dave Maltz
 - [ ] Firewood and tree felling [#32](https://github.com/MeanyLodge/Committee/issues/32)
+
+#### Phil Christy
+- [ ] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
 
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter [#31](https://github.com/MeanyLodge/Committee/issues/31)
