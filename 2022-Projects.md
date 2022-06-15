@@ -34,6 +34,7 @@
 - [ ] Design and install new propane powered generator for lodge
 
 #### Matt Simerson
+- [ ] Spray foam the underside of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] FUNDED: Replace broken office window
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
@@ -44,6 +45,7 @@
 #### Shawn Bertagnole
 - [ ] New furnace requires multi-year seasoned wood, build new drying shed for 2 yrs of wood
 - [x] New mountaineers sign (current one broken during 2020 tree felling) Shawn
+
 
 #### Dave Claar
 - [x] Brush 420 Rd, clean ditches, fill potholes
