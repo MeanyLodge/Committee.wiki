@@ -11,6 +11,8 @@
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
 
+#### Dave Maltz
+- [ ] Firewood and tree felling [#32](https://github.com/MeanyLodge/Committee/issues/32)
 
 #### Michael Moreland
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter [#31](https://github.com/MeanyLodge/Committee/issues/31)
