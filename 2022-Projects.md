@@ -35,6 +35,7 @@
 
 #### Matt Simerson
 - [ ] Spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
+- [ ] tunnel: seal the concrete walls and paint [#28](https://github.com/MeanyLodge/Committee/issues/28)
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] FUNDED: Replace broken office window
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
