@@ -34,7 +34,7 @@
 - [ ] Design and install new propane powered generator for lodge
 
 #### Matt Simerson
-- [ ] Dig & pour footings for the kitchen expansion
+- [ ] Dig & pour footings for the kitchen expansion [#23](https://github.com/MeanyLodge/Committee/issues/23)
 - [ ] Spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
 - [ ] tunnel: seal the concrete walls and paint [#28](https://github.com/MeanyLodge/Committee/issues/28)
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
