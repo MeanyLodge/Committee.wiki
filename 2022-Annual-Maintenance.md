@@ -32,7 +32,7 @@
 - [ ] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
 - Fuel
-    - [ ] purchase diesel fuel: [tank info](https://meanylodge.github.io/Diesel-Hut).
+    - [ ] purchase diesel fuel: [tank info](https://meanylodge.github.io/Building/Diesel-Hut).
     - purchase gasoline
         - [ ] cat house tank
         - [ ] diesel hut tank
