@@ -13,6 +13,7 @@
 
 ### Kate's Notes & Sketches
 
-I’ve attached my notes/sketches.
- 
- 
+
+![Evernote Snapshot 20200223 105734](https://user-images.githubusercontent.com/261635/174197085-0a013e7d-8889-426b-addd-219bfd35940a.png)
+
+![Evernote Snapshot 20200223 105755](https://user-images.githubusercontent.com/261635/174197091-3514e7f4-4e6d-4f47-ba2d-2f8721dcf061.png)
