@@ -13,7 +13,7 @@
 >
 > Most wound up in the men’s dorm.  All but 4 of the women’s bunks are too narrow for the Ikea mattresses (although they are MUCH better than the old beat down foam). -- Kate, 2021-03-31
 >
-> The mattresses in the Womens dorm measure 30X78.  These are 30X75.  There should be several ways to fill that gap...[ZINUS 5 Inch Youth Memory Foam Mattress](https://www.amazon.com/Zinus-Memory-Mattress-Narrow-Replacement/dp/B074QVPRY9)
+> The mattresses in the Womens dorm measure 30X78.  These are 30X75.  There should be several ways to fill that gap...[ZINUS 5 Inch Youth Memory Foam Mattress](https://www.amazon.com/Zinus-Memory-Mattress-Narrow-Replacement/dp/B074QVPRY9) -- Michael F, 2022-06-15
 >
 > Youth mattresses are softer foam, adult weight persons will likely compress them excessively and they won't be very durable. --Matt, 2022-06-15
 >
