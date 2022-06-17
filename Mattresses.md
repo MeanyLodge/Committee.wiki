@@ -5,7 +5,7 @@
 - 4 narrow crappy ones in family dorm + 4 not so bad narrow mattresses.
 - So total of at least 40 narrow mattresses.
 
-### Replacement Options
+### Replacement Conversation
 
 > What are the chances we can replace the uncomfortable foam mattresses with more comfortable foam mattresses? -- Amy, 2021-03-31
 >
