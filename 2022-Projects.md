@@ -5,8 +5,8 @@
 
 #### Michael Froebe
 - [x] FUNDED: repair conduit on power pole next to lodge
-- [ ] FUNDED: Replace kitchen window broken by winter snow
-- [ ] Leaking kitchen sink drains [#33](https://github.com/MeanyLodge/Committee/issues/33)
+- [x] FUNDED: Replace kitchen window broken by winter snow
+- [x] Leaking kitchen sink drains [#33](https://github.com/MeanyLodge/Committee/issues/33)
 
 #### Rick Ingham
 - [ ] Yeti won't shift into reverse [#30](https://github.com/MeanyLodge/Committee/issues/30)
