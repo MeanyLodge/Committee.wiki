@@ -4,7 +4,7 @@
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
 
 #### Michael Froebe
-- [ ] FUNDED: repair conduit on power pole next to lodge
+- [x] FUNDED: repair conduit on power pole next to lodge
 - [ ] FUNDED: Replace kitchen window broken by winter snow
 - [ ] Leaking kitchen sink drains [#33](https://github.com/MeanyLodge/Committee/issues/33)
 
