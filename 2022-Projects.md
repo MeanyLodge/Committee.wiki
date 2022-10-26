@@ -9,15 +9,17 @@
 - [x] Leaking kitchen sink drains [#33](https://github.com/MeanyLodge/Committee/issues/33)
 
 #### Rick Ingham
-- [ ] Yeti won't shift into reverse [#30](https://github.com/MeanyLodge/Committee/issues/30)
+- [x] Yeti won't shift into reverse [#30](https://github.com/MeanyLodge/Committee/issues/30)
 
 #### Dave Maltz
-- [ ] Firewood and tree felling [#32](https://github.com/MeanyLodge/Committee/issues/32)
+- [x] Firewood and tree felling [#32](https://github.com/MeanyLodge/Committee/issues/32)
 
 #### Phil Christy
 - [ ] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
 
 #### Michael Moreland
+- [ ] outlets and lighting in tunnel
+- [x] dam upgrades
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter [#31](https://github.com/MeanyLodge/Committee/issues/31)
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
