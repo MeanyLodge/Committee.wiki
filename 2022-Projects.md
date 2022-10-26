@@ -7,6 +7,7 @@
 - [x] FUNDED: repair conduit on power pole next to lodge
 - [x] FUNDED: Replace kitchen window broken by winter snow
 - [x] Leaking kitchen sink drains [#33](https://github.com/MeanyLodge/Committee/issues/33)
+- [x] FUNDED: Replace broken office window
 
 #### Rick Ingham
 - [x] Yeti won't shift into reverse [#30](https://github.com/MeanyLodge/Committee/issues/30)
@@ -19,7 +20,7 @@
 
 #### Michael Moreland
 - [ ] outlets and lighting in tunnel
-- [x] dam upgrades
+- [x] Dam repair [#25](https://github.com/MeanyLodge/Committee/issues/25)
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter [#31](https://github.com/MeanyLodge/Committee/issues/31)
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
@@ -32,15 +33,13 @@
 - [x] Quarter Pole, replace, fabricate the missing broken off tie off metal hooks for rope
 - [x] Quarter Pole and Mid Tower, inspect and replace pullies, they are 20 years old
 - [ ] Ski Hill, needs new required safety signs
-- [ ] Dam repair [#25](https://github.com/MeanyLodge/Committee/issues/25)
 - [ ] Design and install new propane powered generator for lodge
 
 #### Matt Simerson
-- [ ] Dig & pour footings for the kitchen expansion [#23](https://github.com/MeanyLodge/Committee/issues/23)
+- [x] Dig & pour footings for the kitchen expansion [#23](https://github.com/MeanyLodge/Committee/issues/23)
 - [ ] Spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
-- [ ] tunnel: seal the concrete walls and paint [#28](https://github.com/MeanyLodge/Committee/issues/28)
+- [x] tunnel: seal the concrete walls and paint [#28](https://github.com/MeanyLodge/Committee/issues/28)
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
-- [ ] FUNDED: Replace broken office window
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
 - [ ] add plumbing for drinking fountain and a small sink near the coffee/drink station
 - [ ] caulk unused screw holes in roof of Pump House.
