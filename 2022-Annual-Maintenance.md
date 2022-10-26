@@ -50,7 +50,7 @@
 - [ ] Torque thru bolts on idler and bull wheels
 - [ ] Inspect all wooden wheels for cracks and other defects
 - Mach
-    - [ ] torque universal bolts on drive shaft
+    - [x] torque universal bolts on drive shaft
 - Water System
     - [x] Dam - clean out
     - [ ] Change water filters, ask Phil
