@@ -22,12 +22,12 @@
         - [ ] vacuum dust from coils
         - [x] perform dryer maintenance & desiccant replacement
 - Generators
-    - [ ] Zoo: test & run under load
-    - [ ] Lodge: test & run under load
+    - [x] Zoo: test & run under load
+    - [x] Lodge: test & run under load
 - Water Bars - repair and trench out all existing water bars
     - [x] on the 420 road
     - [x] on lodge property
-- [ ] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
+- [x] Snowmobiles - At each work party, idle the engines for a few minutes to charge the batteries.
 - [x] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [x] inspect and refill mouse traps
 - [ ] refill mouse poison dispensers
@@ -46,7 +46,7 @@
     - [x] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
     - [ ] Add 'Benite' to wheels to improve snow & ice shedding.
 - [x] Firewood - move seasoned wood into the wood shed
-- [ ] Generator gas cans: fill and place in generator hut for ready use during winter.
+- [x] Generator gas cans: fill and place in generator hut for ready use during winter.
 - [ ] Torque thru bolts on idler and bull wheels
 - [ ] Inspect all wooden wheels for cracks and other defects
 - Mach
@@ -54,12 +54,12 @@
 - Water System
     - [x] Dam - clean out
     - [ ] Change water filters, ask Phil
-    - [ ] Clean silt out of dam reservoir
+    - [x] Clean silt out of dam reservoir
 
 
 ### Prior to Mushroom weekend
 - [x] Clean and empty the [Zoo](https://meanylodge.github.io/Zoo)
-- [ ] Set up plywood tables atop sawhorses
+- [x] Set up plywood tables atop sawhorses
 - [x] Clean the [Lodge](https://meanylodge.github.io/Lodge)
 
 ### Last work party [list here](https://github.com/MeanyLodge/Committee/wiki/TODO:-Last-Work-Party)
