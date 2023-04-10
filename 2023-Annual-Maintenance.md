@@ -28,17 +28,18 @@
 - Water Bars - repair and trench out all existing water bars
     - [ ] on the 420 road
     - [ ] on lodge property
-- [ ] inspect and refill mouse traps
-- [ ] refill mouse poison dispensers
+- Rodent control
+    - [ ] inspect and refill mouse traps
+    - [ ] refill mouse poison dispensers (check with Shawn)
 - Fuel
-    - [ ] purchase diesel fuel: [tank info](https://meanylodge.github.io/Building/Diesel-Hut).
-    - purchase gasoline
-        - [ ] cat house tank
-        - [ ] diesel hut tank
     - [ ] purchase propane
+    - [ ] purchase diesel: [tank info](https://meanylodge.github.io/Building/Diesel-Hut)
+    - [ ] fill gasoline tank near Zoo & Cat House
+    - [ ] diesel hut gas tank (likely not needed)
 - Snow Machines
     - [ ] oil and grease
     - [ ] service
+- 
 
 ### Late Fall
 - Rope Tows (all 3)
