@@ -16,20 +16,23 @@
 #### Norm Vigus
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meany-ites know what they are looking at
 
+
 #### Jim Fahey
 - [ ] Ski Hill, needs new required safety signs
 - [ ] Design and install new propane powered generator for lodge
 
+
 #### Matt Simerson
-- [ ] Spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
+- [ ] coordinate Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/41) production
+- [ ] establish defensible space [#39](https://github.com/MeanyLodge/Committee/issues/39)
+- [ ] get Zoo extension final inspection [#14](https://github.com/MeanyLodge/Committee/issues/14)
+- [ ] host a chainsaw safety course at Meany [#43](https://github.com/MeanyLodge/Committee/issues/43)
+- [ ] spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
+- [ ] rebuild "temporary" east wall of first aid & ping pong room
+- [ ] replace electric heaters in dorms with heat pumps
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
 - [ ] caulk unused screw holes in roof of Pump House.
-- [ ] coordinate Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/41) production
-- [ ] host a chainsaw safety course at Meany [#43](https://github.com/MeanyLodge/Committee/issues/43)
-- [ ] establish defensible space [#39](https://github.com/MeanyLodge/Committee/issues/39)
-- [ ] get Zoo extension final inspection [#14](https://github.com/MeanyLodge/Committee/issues/14)
-
 
 
 #### Dave Claar
