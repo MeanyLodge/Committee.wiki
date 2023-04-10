@@ -4,6 +4,10 @@
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
 - [ ] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
 - [ ] build a drying shed to hold 2 seasons of wood
+- [ ] finish removing moldy/musty carpet tiles in First Aid Room
+- [ ] tunnel: replace blocking along lodge to air seal (plywood + foam insulation)
+- [ ] Seal cedar deck railings
+- [ ] Drain line under onion shower needs pipe supports (check with Ben or Matt)
 
 #### Michael Moreland
 - [ ] outlets and lighting in tunnel
