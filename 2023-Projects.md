@@ -10,6 +10,7 @@
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter [#31](https://github.com/MeanyLodge/Committee/issues/31)
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
+- [ ] multi-speed fan for kitchen range hood
 
 
 #### Norm Vigus
