@@ -7,6 +7,7 @@
 - [ ] tunnel: replace blocking along lodge to air seal (plywood + foam insulation)
 - [ ] Seal cedar deck railings
 - [ ] Drain line under onion shower needs pipe supports (check with Ben or Matt)
+- [ ] replace the Turtle tow rope hanging pole (ask Bev)
 
 #### Michael Moreland
 - [ ] multi-speed fan for kitchen range hood
