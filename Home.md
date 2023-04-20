@@ -3,7 +3,6 @@ Welcome to the Meany Lodge Committee wiki!
 This wiki is a complement to the [meanylodge.github.io](https://meanylodge.github.io) web site. Work party information is managed here. Projects that are more than trivial are tracked (see the Issues tab above). Periodically, summaries from here flow to the web site.
 
 #### 2023
-- [Annual Maint.](2023-Annual-Maintenance)
 - [Projects](2023-Projects)
 
 #### 2022
