@@ -6,7 +6,6 @@ This wiki is a complement to the [meanylodge.github.io](https://meanylodge.githu
 - [Projects](2023-Projects)
 
 #### 2022
-- [Annual Maint.](2022-Annual-Maintenance)
 - [Projects](2022-Projects)
 
 #### 2021
