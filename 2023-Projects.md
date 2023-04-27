@@ -9,7 +9,9 @@
 - [ ] Drain line under onion shower needs pipe supports (check with Ben or Matt)
 - [ ] replace the Turtle tow rope hanging pole (ask Bev)
 - [ ] drain check valve under newer shower needs replacing (ask Ben)
-- [ ] maybe: tow rope protection sleeves (Michael Froebe). Cost effective? Worth the effort?
+
+#### Michael Froebe
+- [ ] investigate: tow rope protection sleeve. Cost effective? Worth the effort?
 
 #### Michael Moreland
 - [ ] multi-speed fan for kitchen range hood
@@ -18,10 +20,6 @@
 - [ ] Thing PEX tubing buckles under snow load, change to EMT tubing of similar diameter [#31](https://github.com/MeanyLodge/Committee/issues/31)
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
-
-
-#### Norm Vigus
-- [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meany-ites know what they are looking at
 
 
 #### Jim Fahey
@@ -46,7 +44,16 @@
 - [ ] Brush 420 Rd, clean ditches, fill potholes
 - [ ] Install new culverts on Nikki's to improve drainage
 
+#### Dave Maltz
+
+- [ ] Forest Stewardship Plan
+- [ ] Forestry health improvements, per DNR guidance
+
+#### Norm Vigus
+- [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meany-ites know what they are looking at
+
 ---
+
 # Annual Maintenance
 
 ### Spring / Early Summer
