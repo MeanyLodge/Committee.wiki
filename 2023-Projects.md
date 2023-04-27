@@ -8,6 +8,8 @@
 - [ ] Seal cedar deck railings
 - [ ] Drain line under onion shower needs pipe supports (check with Ben or Matt)
 - [ ] replace the Turtle tow rope hanging pole (ask Bev)
+- [ ] drain check valve under newer shower needs replacing (ask Ben)
+- [ ] maybe: tow rope protection sleeves (Michael Froebe). Cost effective? Worth the effort?
 
 #### Michael Moreland
 - [ ] multi-speed fan for kitchen range hood
