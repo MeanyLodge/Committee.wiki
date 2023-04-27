@@ -10,8 +10,14 @@
 - [ ] replace the Turtle tow rope hanging pole (ask Bev)
 - [ ] drain check valve under newer shower needs replacing (ask Ben)
 
+
+#### Bev & Marion
+- [ ] repair / replace roofs on Tow Hut & Top Hut
+
+
 #### Michael Froebe
 - [ ] investigate: tow rope protection sleeve. Cost effective? Worth the effort?
+- [ ] Telephone Cabin woodstove chimney
 
 #### Michael Moreland
 - [ ] multi-speed fan for kitchen range hood
