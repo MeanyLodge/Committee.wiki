@@ -54,7 +54,7 @@
 
 #### Dave Maltz
 
-- [ ] Forest Stewardship Plan
+- [ ] Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/)
 - [ ] Forestry health improvements, per DNR guidance
 
 #### Norm Vigus
