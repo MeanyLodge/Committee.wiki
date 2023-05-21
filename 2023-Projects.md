@@ -34,10 +34,12 @@
 
 
 #### Matt Simerson
+- [x] install keyless deadbolt on First Aid Room door
+- [x] install door latch & door stops on tunnel doors
 - [ ] coordinate Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/41) production
 - [ ] establish defensible space [#39](https://github.com/MeanyLodge/Committee/issues/39)
 - [ ] get Zoo extension final inspection [#14](https://github.com/MeanyLodge/Committee/issues/14)
-- [ ] host a chainsaw safety course at Meany [#43](https://github.com/MeanyLodge/Committee/issues/43)
+- [x] host a chainsaw safety course at Meany [#43](https://github.com/MeanyLodge/Committee/issues/43)
 - [ ] spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
 - [ ] rebuild "temporary" east wall of first aid & ping pong room
 - [ ] replace electric heaters in dorms with heat pumps
