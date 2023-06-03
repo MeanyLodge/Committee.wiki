@@ -2,7 +2,6 @@
 
 #### Needs a Project Leader
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
-- [x] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
 - [ ] finish removing moldy/musty carpet tiles in First Aid Room
 - [ ] tunnel: replace blocking along lodge to air seal (plywood + foam insulation)
 - [ ] Seal cedar deck railings
@@ -16,6 +15,7 @@
 
 
 #### Michael Froebe
+- [x] Water line between Dam & Cistern subject to freezing [#25](https://github.com/MeanyLodge/Committee/issues/25)
 - [ ] investigate: tow rope protection sleeve. Cost effective? Worth the effort?
 - [ ] Telephone Cabin woodstove chimney
 
