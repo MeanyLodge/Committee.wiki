@@ -3,7 +3,10 @@
 #### Needs a Project Leader
 - [ ] repair damaged power line [#20](https://github.com/MeanyLodge/Committee/issues/20)
 - [ ] finish removing moldy/musty carpet tiles in First Aid Room
-- [ ] tunnel: replace blocking along lodge to air seal (plywood + foam insulation)
+- Tunnel
+    - [ ] replace blocking along lodge to air seal (plywood + foam insulation)
+    - [ ] restore "front light" (above deck)
+    - [ ] restore mural (currently in propane hut)
 - [ ] Seal cedar deck railings
 - [ ] Drain line under onion shower needs pipe supports (check with Ben or Matt)
 - [ ] replace the Turtle tow rope hanging pole (ask Bev)
@@ -50,6 +53,7 @@
 - [ ] caulk unused screw holes in roof of Pump House.
 - [ ] get PSE-supplied EVSEs installed
 - [ ] take delivery of electric snowmobile
+- [x] tunnel: install door latches & stops
 
 
 #### Dave Claar
