@@ -44,10 +44,12 @@
 - [x] host a chainsaw safety course at Meany [#43](https://github.com/MeanyLodge/Committee/issues/43)
 - [ ] spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
 - [ ] rebuild "temporary" east wall of first aid & ping pong room
-- [ ] replace electric heaters in dorms with heat pumps
+- [ ] FUNDED: replace electric heaters in dorms with heat pumps
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
 - [ ] caulk unused screw holes in roof of Pump House.
+- [ ] get PSE-supplied EVSEs installed
+- [ ] take delivery of electric snowmobile
 
 
 #### Dave Claar
