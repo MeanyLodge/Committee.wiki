@@ -93,7 +93,7 @@
     - [ ] Mow grass around lodge and on the hill
 - Kitchen:
     - [ ] stove/range annual maintenance
-    - [ ] range hood
+    - [ ] range hood, remove filters and clean hood, filters, and vent pipes
     - [ ] remind expired food workers to renew their cards
     - fridge
         - [ ] vacuum dust from coils
