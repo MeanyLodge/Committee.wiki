@@ -119,12 +119,13 @@
 
 ### Late Fall
 - Rope Tows (all 3)
-    - [ ] pulleys - grease all 3 of [Jim's](https://meanylodge.github.io/Jim-Fahey) tows
-    - [ ] Add 'Benite' to wheels to improve snow & ice shedding.
+    - [ ] grease the pulleys (Alicia)
+    - [ ] Add 'Benite' to wheels to improve snow & ice shedding. (Norm & Rick)
     - [ ] Mach: torque tow hub lug nuts
     - [ ] Mach: torque u-joint bolts
     - [ ] Torque thru bolts on idler and bull wheels
     - [ ] Inspect all wooden wheels for cracks and other defects
+    - [ ] Inspect wire rope pulleys and wire (Alicia & Michael F)
 - [ ] Firewood: move seasoned wood into the wood shed
 - [ ] Generator: fill and place gas cans in generator hut for ready use during winter.
 - Water System
