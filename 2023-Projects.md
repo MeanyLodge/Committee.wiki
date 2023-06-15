@@ -9,6 +9,7 @@
 - [ ] replace the Turtle tow rope hanging pole (ask Bev)
 - [ ] drain check valve under newer shower needs replacing (ask Ben)
 - [ ] Thing upgrades [#31](https://github.com/MeanyLodge/Committee/issues/31)
+- [ ] outlets and lighting in Zoo extension
 
 
 #### Bev & Marion
@@ -23,7 +24,6 @@
 #### Michael Moreland
 - [ ] multi-speed fan for kitchen range hood
 - [ ] outlets and lighting in tunnel
-- [ ] outlets and lighting in Zoo extension
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
 
