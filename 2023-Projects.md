@@ -62,8 +62,8 @@
 
 #### Dave Maltz
 
-- [ ] Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/)
-- [ ] Forestry health improvements, per DNR guidance
+- [ ] complete Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/)
+- [ ] Forestry health improvements, per expert (DNR, ecologists, forestry consultants) guidance
 
 #### Norm Vigus
 - [ ] Mach Tow Routing Jigs labelling currently stored loose in Tow Hut Attic, attach proper (metal or laminated) labels to jigs so future Meany-ites know what they are looking at
