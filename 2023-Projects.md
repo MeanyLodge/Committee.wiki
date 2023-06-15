@@ -41,7 +41,7 @@
 #### Matt Simerson
 - [x] install keyless deadbolt on First Aid Room door
 - [x] install door latch & door stops on tunnel doors
-- [ ] coordinate Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/41) production
+- [x] coordinate Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/41) production
 - [ ] establish defensible space [#39](https://github.com/MeanyLodge/Committee/issues/39)
 - [ ] get Zoo extension final inspection [#14](https://github.com/MeanyLodge/Committee/issues/14)
 - [x] host a chainsaw safety course at Meany [#43](https://github.com/MeanyLodge/Committee/issues/43)
