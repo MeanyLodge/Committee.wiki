@@ -26,6 +26,7 @@
 - [ ] outlets and lighting in tunnel
 - [ ] Shipping containers for storage [#8](https://github.com/MeanyLodge/Committee/issues/8)
 - [ ] Ski Hill trench for comms & power [#15](https://github.com/MeanyLodge/Committee/issues/15)
+- [ ] Update Fire suppression to run off gravity water supply
 
 
 #### Jim Fahey
