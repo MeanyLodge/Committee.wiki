@@ -7,14 +7,15 @@
     - [ ] replace blocking along lodge to air seal (plywood + foam insulation)
     - [ ] restore "front light" (above deck)
     - [ ] restore mural (currently in propane hut)
+- Fire Safety
+    - [ ] fire: spread a 2" deep layer of gravel around all buildings
+    - [ ] fire: cover all holes / gaps / cracks and buildings with screen to keep out embers
 - [ ] Seal cedar deck railings
 - [ ] Drain line under onion shower needs pipe supports (check with Ben or Matt)
 - [ ] replace the Turtle tow rope hanging pole (ask Bev)
 - [ ] drain check valve under newer shower needs replacing (ask Ben)
 - [ ] Thing upgrades [#31](https://github.com/MeanyLodge/Committee/issues/31)
 - [ ] outlets and lighting in Zoo extension
-- [ ] fire: spread a 2" deep layer of gravel around all buildings
-- [ ] fire: cover all holes / gaps / cracks and buildings with screen to keep out embers
 
 
 #### Bev & Marion
