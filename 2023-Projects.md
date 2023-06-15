@@ -13,6 +13,8 @@
 - [ ] drain check valve under newer shower needs replacing (ask Ben)
 - [ ] Thing upgrades [#31](https://github.com/MeanyLodge/Committee/issues/31)
 - [ ] outlets and lighting in Zoo extension
+- [ ] fire: spread a 2" deep layer of gravel around all buildings
+- [ ] fire: cover all holes / gaps / cracks and buildings with screen to keep out embers
 
 
 #### Bev & Marion
