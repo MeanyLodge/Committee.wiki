@@ -81,8 +81,6 @@
 - [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [x] Reader board on 420 road: transport up to the lodge
 - [ ] Wood stove: sweep the chimney
-- [ ] carpenter ant control around the lodge
-- [ ] carpenter ant control around the power poles
 
 
 ### Summer / Fall
@@ -104,9 +102,11 @@
 - Water Bars - repair and trench out all existing water bars
     - [ ] on the 420 road
     - [ ] on lodge property
-- Rodent control
+- Pest control
     - [ ] inspect and refill mouse traps
     - [ ] refill mouse poison dispensers (check with Shawn)
+    - [ ] carpenter ant control around the lodge
+    - [ ] carpenter ant control around the power poles
 - Fuel
     - [ ] purchase propane
     - [ ] purchase diesel: [tank info](https://meanylodge.github.io/Building/Diesel-Hut)
