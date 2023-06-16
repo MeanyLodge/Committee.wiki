@@ -79,7 +79,7 @@
 - [ ] Firewood - split and stack outdoors, so the summer warmth seasons it
 - [ ] Fire safety: remove all wood and woody debris from a 100' perimeter around the buildings
 - [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
-- [ ] Reader board on 420 road: transport up to the lodge
+- [x] Reader board on 420 road: transport up to the lodge
 - [ ] Wood stove: sweep the chimney
 - [ ] carpenter ant control around the lodge
 - [ ] carpenter ant control around the power poles
