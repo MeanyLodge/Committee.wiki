@@ -11,7 +11,7 @@
     - [ ] fire: spread a 2" deep layer of gravel around all buildings
     - [ ] fire: cover all holes / gaps / cracks and buildings with screen to keep out embers
 - [ ] Seal cedar deck railings
-- [ ] Drain line under onion shower needs pipe supports (check with Ben or Matt)
+- [x] Drain line under onion shower needs pipe supports (check with Ben or Matt)
 - [ ] replace the Turtle tow rope hanging pole (ask Bev)
 - [ ] drain check valve under newer shower needs replacing (ask Ben)
 - [ ] Thing upgrades [#31](https://github.com/MeanyLodge/Committee/issues/31)
@@ -19,7 +19,7 @@
 
 
 #### Bev & Marion
-- [ ] repair / replace roofs on Tow Hut & Top Hut
+- [x] repair / replace roofs on Tow Hut & Top Hut
 
 
 #### Michael Froebe
@@ -45,12 +45,12 @@
 - [x] install keyless deadbolt on First Aid Room door
 - [x] install door latch & door stops on tunnel doors
 - [x] coordinate Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/41) production
-- [ ] fire: establish defensible space [#39](https://github.com/MeanyLodge/Committee/issues/39)
-- [ ] get Zoo extension final inspection [#14](https://github.com/MeanyLodge/Committee/issues/14)
+- [x] fire: establish defensible space [#39](https://github.com/MeanyLodge/Committee/issues/39)
+- [x] get Zoo extension final inspection [#14](https://github.com/MeanyLodge/Committee/issues/14)
 - [x] host a chainsaw safety course at Meany [#43](https://github.com/MeanyLodge/Committee/issues/43)
 - [ ] spray foam the underside of the deck / roof of the tunnel [#29](https://github.com/MeanyLodge/Committee/issues/29)
-- [ ] rebuild "temporary" east wall of first aid & ping pong room
-- [ ] FUNDED: replace electric heaters in dorms with heat pumps
+- [ ] FUNDED: rebuild "temporary" east wall of first aid & ping pong room
+- [x] FUNDED: replace electric heaters in dorms with heat pumps
 - [ ] FUNDED: widen and slope the driveway [#13](https://github.com/MeanyLodge/Committee/issues/13)
 - [ ] insulate wood shed wall, cannot use styrofoam or batting because of hornets/insects
 - [ ] caulk unused screw holes in roof of Pump House.
@@ -65,7 +65,7 @@
 
 #### Dave Maltz
 
-- [ ] complete Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/)
+- [x] complete Forest Stewardship Plan [#41](https://github.com/MeanyLodge/Committee/issues/)
 - [ ] Forestry health improvements, per expert (DNR, ecologists, forestry consultants) guidance
 
 #### Norm Vigus
@@ -76,11 +76,11 @@
 # Annual Maintenance
 
 ### Spring / Early Summer
-- [ ] Firewood - split and stack outdoors, so the summer warmth seasons it
-- [ ] Fire safety: remove all wood and woody debris from a 100' perimeter around the buildings
-- [ ] Chip limbs from winter debris and firewood and spread chips on the XC trails
+- [x] Firewood - split and stack outdoors, so the summer warmth seasons it
+- [x] Fire safety: remove all wood and woody debris from a 100' perimeter around the buildings
+- [x] Chip limbs from winter debris and firewood and spread chips on the XC trails
 - [x] Reader board on 420 road: transport up to the lodge
-- [ ] Wood stove: sweep the chimney
+- [x] Wood stove: sweep the chimney
 
 
 ### Summer / Fall
